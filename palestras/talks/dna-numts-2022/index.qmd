@@ -1,0 +1,15 @@
+---
+title: "DNA Mitocondrial em Genomas Nucleares"
+description: "Identificação de cópias de DNA mitocondrial (NUMTs) em genomas de anelídeos."
+date: "2022-10-15"
+categories: [Conferência, Genética, Annelida]
+image: "https://via.placeholder.com/400x300?text=Genética+Annelida"
+---
+
+### Apresentação Técnica
+
+Apresentado em Puerto Varas, Chile, este trabalho tratou da identificação de **NUMTs (Nuclear Mitochondrial DNA segments)** em genomas nucleares de anelídeos. A pesquisa é fundamental para evitar erros em estudos de filogeografia e DNA barcoding que utilizam marcadores mitocondriais.
+
+**Destaques:**  
+- Metodologias de bioinformática para detecção de NUMTs.  
+- Implicações para a sistemática molecular de invertebrados marinhos.  

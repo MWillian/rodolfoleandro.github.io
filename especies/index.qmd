@@ -1,0 +1,17 @@
+---
+title: "Novas Espécies"
+subtitle: "Contribuições para a taxonomia e descrição da biodiversidade marinha"
+listing:
+  contents: entries
+  type: grid
+  sort: "date desc"
+  categories: true
+  grid-columns: 3
+  image-height: 250px
+page-layout: full
+---
+
+A descrição de novos táxons é fundamental para compreender a evolução e garantir a conservação dos ecossistemas marinhos. Abaixo estão listadas algumas das espécies e gêneros descritos ou revisados ao longo da minha trajetória acadêmica.
+
+::: {#hero-heading}
+:::

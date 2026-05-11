@@ -1,0 +1,18 @@
+---
+title: "Syllidae incertae sedis"
+description: "Descoberta de dois novos silídeos de posição taxonômica incerta em ilhas oceânicas brasileiras."
+date: "2024-03-04"
+categories: [Annelida, Syllidae, Novas Espécies, Taxonomia]
+image: "https://via.placeholder.com/400x300?text=Incertae+sedis"
+---
+
+### Resumo do Descobrimento
+
+Em uma publicação recente no *European Journal of Taxonomy*, foram descritos dois novos silídeos classificados como *incertae sedis*. As amostras foram obtidas em ilhas oceânicas brasileiras, reforçando a importância dessas áreas como hotspots de biodiversidade ainda não catalogada.
+
+**Destaques:**  
+- **Novidade:** Dois novos táxons descritos.  
+- **Localidade:** Ilhas oceânicas brasileiras.  
+- **Publicação:** European Journal of Taxonomy.  
+
+[Acesse o artigo completo](https://doi.org/10.5852/ejt.2024.925.2447)

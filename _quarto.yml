@@ -2,31 +2,55 @@ project:
   type: website
   output-dir: docs
 
-website:
-  title: "Rodolfo Leandro do Nascimento Silva"
-  navbar:
-    tools:
-      - icon: github
-        href: https://www.github.com/mauriciovancine/mauriciovancine.github.io
-    right:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+lang: pt-BR
 
+website:
+  title: "Rodolfo L. N. Silva"
+
+  navbar:
+    search: true
+    right:
+      - text: "Início"
+        href: index.qmd
+      - text: "Sobre"
+        href: about\about.qmd
+      - text: "Novas Espécies" 
+        href: especies\index.qmd
+      - text: "Pesquisa"
+        href: pesquisa.qmd
+      - text: "Publicações"
+        href: publicacoes.qmd
+      - text: "Palestras" 
+        href: palestras\index.qmd
+      - text: "Ensino & Orientações"
+        href: ensino.qmd
+      - text: "CV"
+        href: cv.qmd
 
   page-footer:
     left: >-
-     Rodolfo Leandro do Nascimento Silva 2026 &#169;\ <br> Feito com [Quarto](https://quarto.org){target="_blank"}.
-    center: 
+      &#169; 2026 Rodolfo L. N. Silva &#8729; Feito com [Quarto](https://quarto.org){target="_blank"}.
+    center:
       - icon: github
         aria-label: GitHub
-        href: https://github.com/mauriciovancine
+        href: https://github.com/rodrigo-leandro 
+      - text: "{{< ai orcid >}}"
+        aria-label: "ORCID"
+        href: https://orcid.org/0000-0002-2133-0880
+      - text: "{{< ai lattes >}}"
+        aria-label: "Lattes"
+        href: http://lattes.cnpq.br/4154959001863047
+      - icon: linkedin
+        aria-label: LinkedIn
+        href: https://www.linkedin.com/in/rodolfo-leandro
+    right:
+      - text: "Contato"
+        href: contato.qmd
+
 format:
   html:
     theme:
-      - sandstone
+      light: cosmo
+      dark: darkly
     css: styles.css
     toc: true
-
-
-

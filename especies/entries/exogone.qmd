@@ -1,0 +1,18 @@
+---
+title: "Exogone sp. nov."
+description: "Descrição de nova espécie e notas sobre a diversidade oculta no gênero Exogone em ilhas oceânicas."
+date: "2020-05-13"
+categories: [Annelida, Syllidae, Exogoninae, Ilhas Oceânicas]
+image: "https://via.placeholder.com/400x300?text=Exogone+sp.+nov."
+---
+
+### Resumo do Descobrimento
+
+Este trabalho, publicado na *Marine Biodiversity*, foca no gênero *Exogone* Ørsted, 1845 coletado em ilhas oceânicas brasileiras. Além da descrição de uma nova espécie, o estudo traz notas importantes sobre a possibilidade de diversidade oculta dentro deste gênero na região.
+
+**Destaques:**  
+- **Foco Geográfico:** Ilhas oceânicas brasileiras.  
+- **Contribuição:** Descrição taxonômica e análise de diversidade oculta.  
+- **Publicação:** Marine Biodiversity.  
+
+[Acesse o artigo completo](https://doi.org/10.1007/s12526-020-01054-y)

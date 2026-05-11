@@ -1,0 +1,16 @@
+---
+title: "Evolução do Tamanho Corporal em Syllidae"
+description: "Apresentação oral sobre os mecanismos evolutivos que moldam o tamanho desses anelídeos."
+date: "2025-05-10"
+categories: [Simpósio, Zoologia, Evolução]
+image: "https://via.placeholder.com/400x300?text=Syllidae+Evolution"
+---
+
+### Resumo
+
+Nesta palestra apresentada no **IV Simpósio Brasileiro de Polychaeta**, discuti os mecanismos subjacentes à evolução do tamanho corporal na família Syllidaec. O trabalho investiga como pressões seletivas e atributos biológicos influenciam a diversidade morfológica deste grupo.
+
+**Principais Pontos:**  
+- Análise de tendências evolutivas em Syllidae.  
+- Relação entre morfologia e filogenia.  
+- Contribuição para o entendimento da disparidade morfológica no grupo.  

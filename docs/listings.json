@@ -1,0 +1,27 @@
+[
+  {
+    "listing": "/especies/index.html",
+    "items": [
+      "/especies/entries/incertae-sedis.html",
+      "/especies/entries/salvatoria.html",
+      "/especies/entries/exogone.html",
+      "/especies/entries/branchiosyllis.html",
+      "/especies/entries/noronha-syllidae.html"
+    ]
+  },
+  {
+    "listing": "/palestras/index.html",
+    "items": [
+      "/palestras/talks/simposio-polychaeta-2025/index.html",
+      "/palestras/talks/tamanho-corporal-2025/index.html",
+      "/palestras/talks/curso-ecologia-2025/index.html",
+      "/palestras/talks/dna-numts-2022/index.html",
+      "/palestras/talks/mesa-redonda-2020/index.html",
+      "/palestras/talks/coral-sol-2020/index.html"
+    ]
+  },
+  {
+    "listing": "/publications/index.html",
+    "items": []
+  }
+]

@@ -1,0 +1,16 @@
+---
+title: "Syllidae de Fernando de Noronha"
+description: "Levantamento taxonômico resultando em 10 novas espécies para o arquipélago."
+date: "2018-10-23"
+categories: [Annelida, Fernando de Noronha, Expedição, Biodiversidade]
+image: "https://via.placeholder.com/400x300?text=Fernando+de+Noronha"
+---
+
+### Resumo do Descobrimento
+
+Apresentado no *V Simposio Latinoamericano de Polychaeta*, este trabalho revelou uma riqueza impressionante no Arquipélago de Fernando de Noronha. Foram identificados novos registros e a descrição de 10 novas espécies para a família Syllidae na região.
+
+**Destaques:**  
+- **Riqueza:** 10 novas espécies identificadas.  
+- **Local:** Arquipélago de Fernando de Noronha, Brasil.  
+- **Evento:** V Simposio Latinoamericano de Polychaeta.  

@@ -1,0 +1,16 @@
+---
+title: "Ecologia e Biogeografia de Anelídeos Marinhos"
+description: "Curso ministrado sobre a sistematização do conhecimento e avanços da pesquisa no Brasil."
+date: "2025-03-20"
+categories: [Curso, Pós-Graduação, Macroecologia]
+image: "https://via.placeholder.com/400x300?text=Curso+Ecologia"
+---
+
+### Detalhes do Curso
+
+Este curso de curta duração abordou a **Ecologia de Comunidades, Macroecologia e Biogeografia de Anelídeos Marinhos**. O objetivo foi sistematizar o conhecimento atual e discutir os avanços recentes da área a partir de estudos realizados no litoral brasileiro.
+
+**Tópicos:**  
+- Estrutura de comunidades bentônicas.  
+- Padrões biogeográficos no Atlântico Sul.  
+- Métodos avançados em macroecologia marinha.  

@@ -1,0 +1,17 @@
+---
+title: "Sinopse do gênero Salvatoria"
+description: "Revisão e sinopse das espécies de Salvatoria McIntosh, 1885 em águas brasileiras."
+date: "2021-04-22"
+categories: [Annelida, Syllidae, Sinopse, Brasil]
+image: "https://via.placeholder.com/400x300?text=Salvatoria+McIntosh"
+---
+
+### Resumo da Contribuição
+Publicado na *PLoS One*, este trabalho representa uma sinopse abrangente do gênero *Salvatoria* para as águas costeiras e oceânicas do Brasil. O estudo é fundamental para a sistematização do conhecimento sobre a subfamília Exogoninae na região.
+
+**Destaques:**  
+- **Abrangência:** Águas costeiras e oceânicas brasileiras.  
+- **Gênero:** Salvatoria McIntosh, 1885.  
+- **Publicação:** PLoS One.  
+
+[Acesse o artigo completo](https://doi.org/10.1371/journal.pone.0250472)

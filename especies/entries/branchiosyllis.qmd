@@ -1,0 +1,20 @@
+---
+title: "Branchiosyllis spp."
+description: "Descrição de duas novas espécies de anelídeos associados a esponjas no Nordeste do Brasil."
+date: "2019-03-22"
+categories: [Annelida, Syllidae, Taxonomia, Atlântico Sul]
+image: "https://via.placeholder.com/400x300?text=Branchiosyllis+spp." 
+--- 
+
+### Resumo do Descobrimento
+
+Em trabalho publicado na revista *Zootaxa*, foram descritas duas novas espécies de *Branchiosyllis* (Annelida: Syllidae: Syllinae) coletadas no litoral do Nordeste brasileiro. 
+
+Estas espécies foram encontradas em associação simbiótica com esponjas marinhas, destacando a complexidade das relações ecológicas em ambientes recifais tropicais.
+
+**Destaques:**  
+- **Localidade-tipo:** Nordeste do Brasil.  
+- **Hospedeiros:** Esponjas marinhas (*Porifera*).  
+- **Abordagem:** Taxonomia morfológica detalhada.  
+  
+[Acesse o artigo completo](https://doi.org/10.11646/zootaxa.4568.2.6)

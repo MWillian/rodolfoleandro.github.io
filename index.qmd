@@ -1,14 +1,35 @@
 ---
-title: "Rodolfo Leandro"
-pagetitle: "Rodolfo Leandro"
-subtitle: "Pesquisador Pós-Doutorado na Universidade Federal do Rio de Janeiro"
+title: "Rodolfo Leandro Nascimento Silva"
+image: img/avatar.jpg 
 
 about:
-    template: trestles
-    links:
-        - icon: linkedin
+  template: trestles
+  image-shape: round
+  image-width: 20em
+  links:
+    - icon: mortarboard
+      text: Lattes
+      href: http://lattes.cnpq.br/4154959001863047
+    - icon: orcid
+      text: ORCID
+      href: https://orcid.org/0000-0002-2133-0880
+    - icon: github
+      text: GitHub
+      href: https://github.com/seuirmao 
+    - icon: envelope
+      text: Email
+      href: mailto:rleandronascimento@gmail.com
+
+page-layout: full
+
+execute: 
+  freeze: false
+  echo: false
+  warning: false
 ---
 
-Breve resumo sobre quem é o seu irmão, o que ele faz e quais são as suas especialidades. 
+## Biografia
 
-[Saiba mais →](about.qmd)
+Sou ecólogo, cientista de dados e doutor em Biodiversidade e Biologia Evolutiva pela UFRJ. Minha trajetória é marcada pela paixão pela biodiversidade marinha, com foco especial na taxonomia e ecologia de comunidades de Polychaeta.
+
+[Saiba mais &rarr;](/about.qmd)

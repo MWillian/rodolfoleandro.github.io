@@ -1,0 +1,14 @@
+---
+title: "The Fundão dam failure: Iron ore tailing impact on marine benthic macrofauna"
+description: "Estudo sobre o impacto dos rejeitos de minério de ferro na macrofauna bentônica marinha após o maior desastre ambiental do Brasil."
+date: "2022-07-01"
+categories: [Ecologia Aplicada, Impacto Ambiental, Marine Benthos]
+image: "https://via.placeholder.com/400x300?text=Impacto+Ambiental"
+---
+
+**Periódico:** Science of the Total Environment (STOTEN)  
+**Autores:** Nascimento, R. L. et al.
+
+Este trabalho investigou os impactos da lama de rejeito de minério de ferro decorrentes do rompimento da barragem de Fundão (Mariana-MG) sobre a plataforma continental marinha. As análises demonstraram alterações significativas na estrutura das comunidades bentônicas.
+
+[Acesse o artigo completo](https://doi.org/10.1016/j.scitotenv.2022.156205)
