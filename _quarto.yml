@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Rodolfo Leandro do Nascimento Silva"
+  navbar:
+    tools:
+      - icon: github
+        href: https://www.github.com/mauriciovancine/mauriciovancine.github.io
+    right:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+
+  page-footer:
+    left: >-
+     Rodolfo Leandro do Nascimento Silva 2026 &#169;\ <br> Feito com [Quarto](https://quarto.org){target="_blank"}.
+    center: 
+      - icon: github
+        aria-label: GitHub
+        href: https://github.com/mauriciovancine
+format:
+  html:
+    theme:
+      - sandstone
+    css: styles.css
+    toc: true
+
+
+

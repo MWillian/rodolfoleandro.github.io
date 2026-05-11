@@ -1,0 +1,14 @@
+---
+title: "Rodolfo Leandro"
+pagetitle: "Rodolfo Leandro"
+subtitle: "Pesquisador Pós-Doutorado na Universidade Federal do Rio de Janeiro"
+
+about:
+    template: trestles
+    links:
+        - icon: linkedin
+---
+
+Breve resumo sobre quem é o seu irmão, o que ele faz e quais são as suas especialidades. 
+
+[Saiba mais →](about.qmd)
