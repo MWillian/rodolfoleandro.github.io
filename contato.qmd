@@ -1,0 +1,67 @@
+---
+title: "Contato"
+page-layout: full
+editor: source
+---
+
+::::::::: {.grid .mt-5}
+
+::: {.g-col-12 .g-col-md-5}
+### Vamos Conversar?
+
+Tem interesse em colaborar em projetos de pesquisa, falar sobre biodiversidade marinha ou discutir possíveis orientações? Fique à vontade para me enviar uma mensagem!
+
+Este formulário é destinado a contatos profissionais, propostas de projetos, participações em bancas e colaborações acadêmicas.
+
+<br>
+**Outros canais de comunicação:**
+
+<ul class="list-unstyled mt-3" style="line-height: 2.0;">
+  <li><i class="bi bi-envelope-at-fill text-primary me-2"></i> <a href="mailto:rleandronascimento@gmail.com" class="text-decoration-none">rleandronascimento@gmail.com</a></li>
+  <li><i class="bi bi-mortarboard-fill text-primary me-2"></i> <a href="http://lattes.cnpq.br/4154959001863047" target="_blank" class="text-decoration-none">Currículo Lattes</a></li>
+  <li><i class="bi bi-person-vcard text-primary me-2"></i> <a href="https://orcid.org/0000-0002-2133-0880" target="_blank" class="text-decoration-none">Portal ORCID</a></li>
+  <li><i class="bi bi-linkedin text-primary me-2"></i> <a href="https://www.linkedin.com/in/rodolfo-leandro" target="_blank" class="text-decoration-none">LinkedIn</a></li>
+</ul>
+
+:::
+
+::: {.g-col-12 .g-col-md-1}
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .shadow-sm .border-0}
+::: {.card-body .p-4}
+
+```{=html}
+<form action="https://formspree.io/f/SEU_CODIGO_AQUI" method="POST" accept-charset="utf-8">
+  
+  <div class="mb-3">
+    <label for="full-name" class="form-label fw-bold">Nome</label>
+    <input type="text" name="name" id="full-name" class="form-control" placeholder="Como devemos lhe chamar?" required>
+  </div>
+  
+  <div class="mb-3">
+    <label for="email-address" class="form-label fw-bold">E-mail</label>
+    <input type="email" name="_replyto" id="email-address" class="form-control" placeholder="seu@email.com" required>
+  </div>
+  
+  <div class="mb-4">
+    <label for="message" class="form-label fw-bold">Mensagem</label>
+    <textarea rows="5" name="message" id="message" class="form-control" placeholder="Escreva sua mensagem detalhada aqui..." required></textarea>
+  </div>
+  
+  <div class="d-grid">
+    <button type="submit" class="btn btn-primary btn-lg">
+      <i class="bi bi-send-fill me-2"></i> Enviar Mensagem
+    </button>
+  </div>
+
+</form>
+```
+
+:::
+:::
+:::
+
+:::::::::
+

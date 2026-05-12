@@ -1,0 +1,15 @@
+---
+title: "Macroecologia e Biogeografia"
+description: "Padrões de biodiversidade e processos que governam a dimensionalidade de comunidades."
+image: "https://via.placeholder.com/400x300?text=Macroecologia"
+categories: [Macroecologia, Biogeografia, Atlântico]
+---
+
+### Visão Geral  
+Estudo dos padrões de biodiversidade marinha em larga escala e os processos que governam a distribuição das espécies ao longo do Atlântico Sudoeste.  
+
+### Projetos Atuais  
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-briefcase-fill text-primary"></i> <strong>Instituto Serrapilheira:</strong> <span class="text-muted">Investigando os fatores que governam a dimensionalidade de comunidades marinhas costeiras (Coordenador).</span></li>
+</ul>

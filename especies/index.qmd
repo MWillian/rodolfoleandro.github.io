@@ -5,7 +5,7 @@ listing:
   contents: entries
   type: grid
   sort: "date desc"
-  categories: true
+  categories: false
   grid-columns: 3
   image-height: 250px
 page-layout: full

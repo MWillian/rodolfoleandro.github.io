@@ -6,9 +6,11 @@ categories: [Ecologia Aplicada, Impacto Ambiental, Marine Benthos]
 image: "https://via.placeholder.com/400x300?text=Impacto+Ambiental"
 ---
 
-**Periódico:** Science of the Total Environment (STOTEN)  
-**Autores:** Nascimento, R. L. et al.
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-journal-bookmark-fill text-primary"></i> <strong>Periódico:</strong> <span class="text-muted">Science of the Total Environment (STOTEN)</span></li>
+  <li><i class="bi bi-people-fill text-primary"></i> <strong>Autores:</strong> <span class="text-muted">Nascimento, R. L. et al.</span></li>
+</ul>
 
 Este trabalho investigou os impactos da lama de rejeito de minério de ferro decorrentes do rompimento da barragem de Fundão (Mariana-MG) sobre a plataforma continental marinha. As análises demonstraram alterações significativas na estrutura das comunidades bentônicas.
 
-[Acesse o artigo completo](https://doi.org/10.1016/j.scitotenv.2022.156205)
+<p class="mt-4"><a href="https://doi.org/10.1016/j.scitotenv.2022.156205" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>

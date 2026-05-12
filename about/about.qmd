@@ -8,17 +8,21 @@ about:
   image-shape: rounded
   id: hero-heading
   links:
-    - text: "{{< ai lattes >}}"
+    - icon: mortarboard
+      text: "Lattes"
       aria-label: "Lattes"
       href: http://lattes.cnpq.br/4154959001863047
-    - text: "{{< ai orcid >}}"
+    - icon: person-vcard
+      text: "ORCID"
       aria-label: "ORCID"
       href: https://orcid.org/0000-0002-2133-0880
     - icon: github
-      aria-label: GitHub
+      text: "GitHub"
+      aria-label: "GitHub"
       href: https://github.com/rodrigo-leandro
     - icon: linkedin
-      aria-label: LinkedIn
+      text: "LinkedIn"
+      aria-label: "LinkedIn"
       href: https://www.linkedin.com/in/rodolfo-leandro
 format: 
   html: 
@@ -36,11 +40,13 @@ Atualmente, sou **Jovem Pesquisador Fluminense (JPF)** vinculado ao Departamento
 
 ### Trajetória Acadêmica
 
-{{< fa graduation-cap >}} **Doutorado em Biodiversidade e Biologia Evolutiva** ∙ 2019 <br> Universidade Federal do Rio de Janeiro (UFRJ) 
-
-{{< fa graduation-cap >}} **Mestrado em Diversidade Biológica e Conservação** ∙ 2015 <br> Universidade Federal de Alagoas (UFAL) 
-
-{{< fa graduation-cap >}} **Bacharelado em Ciências Biológicas** ∙ 2013 <br> Universidade Federal de Alagoas (UFAL) 
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Doutorado em Biodiversidade e Biologia Evolutiva</strong> &bull; 2019 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ)</span></li>
+  
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Mestrado em Diversidade Biológica e Conservação</strong> &bull; 2015 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+  
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Bacharelado em Ciências Biológicas</strong> &bull; 2013 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+</ul>
 
 ::::
 
@@ -65,6 +71,6 @@ Sou um entusiasta da **Linguagem R** e utilizo métodos estatísticos avançados
 :::
 
 ::: {.callout-tip icon=false}
-## {{< fa broadcast-tower >}} Comunicação e Divulgação
+## <i class="bi bi-mic-fill"></i> Comunicação e Divulgação
 Acredito que a ciência deve romper as bolhas acadêmicas. Sou coordenador do projeto **Diário de Bordo: Narrativas Científicas na Década do Oceano**, um podcast que leva o cotidiano da pesquisa marinha ao grande público, apoiado pelo **Instituto Serrapilheira**.
 :::

@@ -3,11 +3,11 @@ title: "Publicações"
 subtitle: "Artigos científicos, capítulos de livros e produções técnicas na área de zoologia e ecologia marinha."
 listing:
   - id: publicacoes
-    contents: "publications/*/index.qmd"
+    contents: "*/index.qmd"
     type: default 
     fields: [image, date, title, description, categories]
     sort: "date desc"
-    categories: true
+    categories: false
     sort-ui: true
     filter-ui: true
     page-size: 10
@@ -17,7 +17,7 @@ toc: true
 editor: source
 ---
 
-Abaixo estão listados os artigos completos publicados em periódicos científicos.
+Abaixo estão listados os artigos completos publicados em periódicos científicos. Você pode explorar os trabalhos acessando os links de cada um.
 
 ::: {#publicacoes}
 :::

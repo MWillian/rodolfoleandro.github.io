@@ -1,0 +1,17 @@
+---
+title: "Linhas de Pesquisa"
+subtitle: "Explorando a biodiversidade marinha através de múltiplas escalas e abordagens."
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  sort: "title"
+  categories: false
+  grid-columns: 3
+  image-height: 250px
+page-layout: full
+---
+
+Minha pesquisa integra taxonomia clássica, ecologia de comunidades e métodos quantitativos para entender os processos que moldam a vida nos oceanos.
+
+::: {#hero-heading}
+:::

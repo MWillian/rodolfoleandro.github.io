@@ -10,7 +10,9 @@ image: "https://via.placeholder.com/400x300?text=Taxonomia+Brasil"
 
 Participação como debatedor na mesa redonda **"Estado do conhecimento: lacunas, progressos e perspectivas na descoberta de novas espécies"**. Discutimos os desafios da taxonomia moderna e como ferramentas moleculares estão ajudando a preencher as lacunas de biodiversidade na costa brasileira.
 
-**Eixos da Discussão:**  
-- O papel do taxonomista no século XXI.  
-- Integração de dados morfológicos e moleculares.  
-- Estratégias para acelerar a descrição da fauna marinha brasileira.  
+<h5 class="text-primary mt-4"><i class="bi bi-chat-dots-fill"></i> Eixos da Discussão</h5>
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-chat-quote-fill text-primary"></i> <span class="text-muted">O papel do taxonomista no século XXI.</span></li>
+  <li><i class="bi bi-chat-quote-fill text-primary"></i> <span class="text-muted">Integração de dados morfológicos e moleculares.</span></li>
+  <li><i class="bi bi-chat-quote-fill text-primary"></i> <span class="text-muted">Estratégias para acelerar a descrição da fauna marinha brasileira.</span></li>
+</ul>  

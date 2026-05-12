@@ -10,9 +10,10 @@ image: "https://via.placeholder.com/400x300?text=Incertae+sedis"
 
 Em uma publicação recente no *European Journal of Taxonomy*, foram descritos dois novos silídeos classificados como *incertae sedis*. As amostras foram obtidas em ilhas oceânicas brasileiras, reforçando a importância dessas áreas como hotspots de biodiversidade ainda não catalogada.
 
-**Destaques:**  
-- **Novidade:** Dois novos táxons descritos.  
-- **Localidade:** Ilhas oceânicas brasileiras.  
-- **Publicação:** European Journal of Taxonomy.  
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-stars text-primary"></i> <strong>Novidade:</strong> <span class="text-muted">Dois novos táxons descritos</span></li>
+  <li><i class="bi bi-geo-alt-fill text-primary"></i> <strong>Localidade:</strong> <span class="text-muted">Ilhas oceânicas brasileiras</span></li>
+  <li><i class="bi bi-journal-bookmark-fill text-primary"></i> <strong>Publicação:</strong> <span class="text-muted">European Journal of Taxonomy</span></li>
+</ul>
 
-[Acesse o artigo completo](https://doi.org/10.5852/ejt.2024.925.2447)
+<p class="mt-4"><a href="https://doi.org/10.5852/ejt.2024.925.2447" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>

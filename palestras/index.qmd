@@ -7,7 +7,7 @@ listing:
     type: default
     fields: [image, date, title, description, categories]
     sort: "date desc"
-    categories: true
+    categories: false
     sort-ui: true
     filter-ui: true
     page-size: 10

@@ -1,0 +1,17 @@
+---
+title: "Sistemática de Anelídeos"
+description: "Taxonomia, filogenia e evolução de atributos morfológicos de Polychaeta."
+image: "https://via.placeholder.com/400x300?text=Sistemática"
+categories: [Zoologia, Evolução, Polychaeta]
+---
+
+### Visão Geral
+Esta linha de pesquisa foca na sistemática de anelídeos marinhos. Investigamos a evolução de atributos morfológicos e a diversificação de grandes grupos, como a família Syllidae.
+
+### Objetivos  
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-bullseye text-primary"></i> <span class="text-muted">Inferir hipóteses filogenéticas abrangentes.</span></li>
+  <li><i class="bi bi-bullseye text-primary"></i> <span class="text-muted">Investigar a existência de caracteres-chave e sua influência na diversificação.</span></li>
+  <li><i class="bi bi-bullseye text-primary"></i> <span class="text-muted">Delimitar complexos de espécies crípticas.</span></li>
+</ul>  

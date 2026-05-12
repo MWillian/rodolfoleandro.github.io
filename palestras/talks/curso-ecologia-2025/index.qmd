@@ -10,7 +10,9 @@ image: "https://via.placeholder.com/400x300?text=Curso+Ecologia"
 
 Este curso de curta duração abordou a **Ecologia de Comunidades, Macroecologia e Biogeografia de Anelídeos Marinhos**. O objetivo foi sistematizar o conhecimento atual e discutir os avanços recentes da área a partir de estudos realizados no litoral brasileiro.
 
-**Tópicos:**  
-- Estrutura de comunidades bentônicas.  
-- Padrões biogeográficos no Atlântico Sul.  
-- Métodos avançados em macroecologia marinha.  
+<h5 class="text-primary mt-4"><i class="bi bi-card-list"></i> Tópicos Abordados</h5>
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Estrutura de comunidades bentônicas.</span></li>
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Padrões biogeográficos no Atlântico Sul.</span></li>
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Métodos avançados em macroecologia marinha.</span></li>
+</ul>  

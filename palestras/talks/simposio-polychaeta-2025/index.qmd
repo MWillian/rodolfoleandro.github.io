@@ -12,7 +12,9 @@ No **IV Simpósio Brasileiro de Polychaeta**, realizado em Niterói, apresentei 
 
 Além da apresentação oral, participei da organização do evento e atuei como avaliador ad hoc de estudos nas áreas de Ecologia e Sistemática.
 
-**Tópicos abordados:**  
-* Evolução morfológica em anelídeos.  
-* Sistemática da família Syllidae.  
-* Lacunas de conhecimento no Atlântico Sudoeste.  
+<h5 class="text-primary mt-4"><i class="bi bi-card-list"></i> Tópicos Abordados</h5>
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Evolução morfológica em anelídeos.</span></li>
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Sistemática da família Syllidae.</span></li>
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Lacunas de conhecimento no Atlântico Sudoeste.</span></li>
+</ul>  

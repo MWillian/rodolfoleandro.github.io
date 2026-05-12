@@ -12,9 +12,10 @@ Em trabalho publicado na revista *Zootaxa*, foram descritas duas novas espécies
 
 Estas espécies foram encontradas em associação simbiótica com esponjas marinhas, destacando a complexidade das relações ecológicas em ambientes recifais tropicais.
 
-**Destaques:**  
-- **Localidade-tipo:** Nordeste do Brasil.  
-- **Hospedeiros:** Esponjas marinhas (*Porifera*).  
-- **Abordagem:** Taxonomia morfológica detalhada.  
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-geo-alt-fill text-primary"></i> <strong>Localidade-tipo:</strong> <span class="text-muted">Nordeste do Brasil</span></li>
+  <li><i class="bi bi-droplet-fill text-primary"></i> <strong>Hospedeiros:</strong> <span class="text-muted">Esponjas marinhas (Porifera)</span></li>
+  <li><i class="bi bi-search text-primary"></i> <strong>Abordagem:</strong> <span class="text-muted">Taxonomia morfológica detalhada</span></li>
+</ul>
   
-[Acesse o artigo completo](https://doi.org/10.11646/zootaxa.4568.2.6)
+<p class="mt-4"><a href="https://doi.org/10.11646/zootaxa.4568.2.6" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>

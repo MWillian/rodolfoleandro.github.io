@@ -10,6 +10,8 @@ image: "https://via.placeholder.com/400x300?text=Genética+Annelida"
 
 Apresentado em Puerto Varas, Chile, este trabalho tratou da identificação de **NUMTs (Nuclear Mitochondrial DNA segments)** em genomas nucleares de anelídeos. A pesquisa é fundamental para evitar erros em estudos de filogeografia e DNA barcoding que utilizam marcadores mitocondriais.
 
-**Destaques:**  
-- Metodologias de bioinformática para detecção de NUMTs.  
-- Implicações para a sistemática molecular de invertebrados marinhos.  
+<h5 class="text-primary mt-4"><i class="bi bi-star-fill"></i> Destaques</h5>
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Metodologias de bioinformática para detecção de NUMTs.</span></li>
+  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Implicações para a sistemática molecular de invertebrados marinhos.</span></li>
+</ul>  

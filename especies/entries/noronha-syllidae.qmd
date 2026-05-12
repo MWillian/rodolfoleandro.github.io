@@ -10,7 +10,8 @@ image: "https://via.placeholder.com/400x300?text=Fernando+de+Noronha"
 
 Apresentado no *V Simposio Latinoamericano de Polychaeta*, este trabalho revelou uma riqueza impressionante no Arquipélago de Fernando de Noronha. Foram identificados novos registros e a descrição de 10 novas espécies para a família Syllidae na região.
 
-**Destaques:**  
-- **Riqueza:** 10 novas espécies identificadas.  
-- **Local:** Arquipélago de Fernando de Noronha, Brasil.  
-- **Evento:** V Simposio Latinoamericano de Polychaeta.  
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-water text-primary"></i> <strong>Riqueza:</strong> <span class="text-muted">10 novas espécies identificadas</span></li>
+  <li><i class="bi bi-geo-alt-fill text-primary"></i> <strong>Local:</strong> <span class="text-muted">Arquipélago de Fernando de Noronha, Brasil</span></li>
+  <li><i class="bi bi-calendar-event-fill text-primary"></i> <strong>Evento:</strong> <span class="text-muted">V Simposio Latinoamericano de Polychaeta</span></li>
+</ul>  

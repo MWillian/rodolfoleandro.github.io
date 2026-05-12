@@ -6,11 +6,12 @@ about:
   template: trestles
   image-shape: round
   image-width: 20em
+
   links:
     - icon: mortarboard
       text: Lattes
       href: http://lattes.cnpq.br/4154959001863047
-    - icon: orcid
+    - icon: person-vcard
       text: ORCID
       href: https://orcid.org/0000-0002-2133-0880
     - icon: github
@@ -28,8 +29,11 @@ execute:
   warning: false
 ---
 
-## Biografia
+## Olá! 👋
 
-Sou ecólogo, cientista de dados e doutor em Biodiversidade e Biologia Evolutiva pela UFRJ. Minha trajetória é marcada pela paixão pela biodiversidade marinha, com foco especial na taxonomia e ecologia de comunidades de Polychaeta.
+Bem-vindo ao meu site pessoal. Sou **Ecólogo, Cientista de Dados e Doutor em Biodiversidade e Biologia Evolutiva** pela Universidade Federal do Rio de Janeiro (UFRJ). 
 
-[Saiba mais &rarr;](/about.qmd)
+Minha trajetória é marcada pela paixão pela biodiversidade marinha, com foco especial na taxonomia, sistemática e ecologia de comunidades de **Polychaeta**, aplicando ferramentas de ciência de dados para compreender a diversidade da vida no oceano.
+
+[Saiba mais sobre a minha trajetória &rarr;](about/about.qmd)
+

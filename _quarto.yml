@@ -17,13 +17,13 @@ website:
       - text: "Novas Espécies" 
         href: especies\index.qmd
       - text: "Pesquisa"
-        href: pesquisa.qmd
+        href: pesquisas\index.qmd
       - text: "Publicações"
-        href: publicacoes.qmd
+        href: publications\index.qmd
       - text: "Palestras" 
         href: palestras\index.qmd
       - text: "Ensino & Orientações"
-        href: ensino.qmd
+        href: ensino\index.qmd
       - text: "CV"
         href: cv.qmd
 
@@ -33,11 +33,13 @@ website:
     center:
       - icon: github
         aria-label: GitHub
-        href: https://github.com/rodrigo-leandro 
-      - text: "{{< ai orcid >}}"
+        href: https://github.com/seuirmao 
+      - icon: person-vcard
+        text: "ORCID"
         aria-label: "ORCID"
         href: https://orcid.org/0000-0002-2133-0880
-      - text: "{{< ai lattes >}}"
+      - icon: mortarboard
+        text: "Lattes"
         aria-label: "Lattes"
         href: http://lattes.cnpq.br/4154959001863047
       - icon: linkedin

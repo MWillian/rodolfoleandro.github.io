@@ -10,6 +10,8 @@ image: "https://via.placeholder.com/400x300?text=Coral-Sol+Associação"
 
 Apresentado no Congresso Brasileiro de Zoologia, o trabalho **"Meu lugar ao sol"** investigou a associação entre anelídeos e o coral invasor *Tubastraea spp.* na Baía da Ilha Grande. O estudo foca em como espécies exóticas alteram as comunidades bentônicas locais.
 
-**Contexto:**
-- Impacto de bioinvasões na biodiversidade nativa.
-- Colonização de substratos por anelídeos em recifes afetados.
+<h5 class="text-primary mt-4"><i class="bi bi-info-circle-fill"></i> Contexto</h5>
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><i class="bi bi-arrow-right-short text-primary"></i> <span class="text-muted">Impacto de bioinvasões na biodiversidade nativa.</span></li>
+  <li><i class="bi bi-arrow-right-short text-primary"></i> <span class="text-muted">Colonização de substratos por anelídeos em recifes afetados.</span></li>
+</ul>
