@@ -1,8 +1,9 @@
 ---
 title: "Rodolfo Leandro Nascimento Silva"
-image: img/avatar.jpg 
+image: img/avatar.jpg
 
 about:
+  id: hero-heading
   template: trestles
   image-shape: round
   image-width: 20em
@@ -10,30 +11,54 @@ about:
   links:
     - icon: mortarboard
       text: Lattes
-      href: http://lattes.cnpq.br/4154959001863047
+      href: https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047
     - icon: person-vcard
       text: ORCID
       href: https://orcid.org/0000-0002-2133-0880
     - icon: github
       text: GitHub
-      href: https://github.com/seuirmao 
+      href: https://github.com/Rodolfolns
+    - icon: binoculars
+      text: iNaturalist
+      href: https://www.inaturalist.org/people/6611462
     - icon: envelope
       text: Email
       href: mailto:rleandronascimento@gmail.com
 
+listing:
+  - id: recent-posts
+    contents: "blog/posts/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    grid-columns: 3
+    max-items: 3
+    fields: [date, title, description, categories]
+
 page-layout: full
 
-execute: 
+execute:
   freeze: false
   echo: false
   warning: false
 ---
 
+:::: {#hero-heading}
+
 ## Olá! 👋
 
-Bem-vindo ao meu site pessoal. Sou **Ecólogo, Cientista de Dados e Doutor em Biodiversidade e Biologia Evolutiva** pela Universidade Federal do Rio de Janeiro (UFRJ). 
+Bem-vindo ao meu site pessoal. Sou **Ecólogo, Cientista de Dados e Doutor em Biodiversidade e Biologia Evolutiva** pela Universidade Federal do Rio de Janeiro (UFRJ).
 
 Minha trajetória é marcada pela paixão pela biodiversidade marinha, com foco especial na taxonomia, sistemática e ecologia de comunidades de **Polychaeta**, aplicando ferramentas de ciência de dados para compreender a diversidade da vida no oceano.
 
 [Saiba mais sobre a minha trajetória &rarr;](about/about.qmd)
 
+::::
+
+---
+
+## Últimos Posts do Blog
+
+::: {#recent-posts}
+:::
+
+[Ver todos os posts &rarr;](blog/index.qmd)
