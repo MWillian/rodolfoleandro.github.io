@@ -1,0 +1,14 @@
+---
+title: "Northward range extension of the parasitic eulimid Annulobalcis aurisflamma (Gastropoda: Caenogastropoda) in the western Atlantic"
+description: "Ampliação de distribuição geográfica do gastrópode parasita Annulobalcis aurisflamma no Atlântico Ocidental."
+date: "2015-01-01"
+categories: [Zoologia, Biogeografia, Atlântico Ocidental]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Periódico:</strong> <span class="text-muted">Marine Biodiversity Records</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Bispo, A., Miranda, A. L. S., Nascimento, R. L., De Albuquerque, E. A., Sovierzoski, H. H., Correia, M. D.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2015</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.1017/s1755267214001456" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

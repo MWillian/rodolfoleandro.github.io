@@ -1,6 +1,6 @@
 ---
 title: "Publicações"
-subtitle: "Artigos científicos, capítulos de livros e produções técnicas na área de zoologia e ecologia marinha."
+subtitle: "Artigos científicos, preprints e produções na área de zoologia, taxonomia e ecologia marinha."
 listing:
   - id: publicacoes
     contents: "*/index.qmd"
@@ -10,13 +10,13 @@ listing:
     categories: true
     sort-ui: true
     filter-ui: true
-    page-size: 10
+    page-size: 20
 page-layout: full
 title-block-banner: false
 toc: true
 ---
 
-Abaixo estão listados os artigos completos publicados em periódicos científicos. Você pode filtrar por categoria, ordenar ou pesquisar nos trabalhos abaixo.
+Abaixo estão listados os artigos científicos e preprints publicados ao longo da minha trajetória acadêmica. Utilize os filtros ou a busca para explorar por tema, ano ou periódico.
 
 ::: {#publicacoes}
 :::

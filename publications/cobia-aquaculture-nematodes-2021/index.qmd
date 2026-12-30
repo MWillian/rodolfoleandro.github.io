@@ -1,0 +1,14 @@
+---
+title: "Impact of cage aquaculture of cobia (Rachycentron canadum) on nematode assemblages in the tropics"
+description: "Avaliação do impacto da piscicultura em tanques-rede sobre assembleias de nematoides marinhos em região tropical."
+date: "2021-01-01"
+categories: [Impacto Ambiental, Aquicultura, Ecologia Bentônica]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Periódico:</strong> <span class="text-muted">Regional Studies in Marine Science</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Pinto, T. K., Nascimento, R. L., Ferreira, R. C., dos Santos, W. A., Hamilton, S., Cavalli, R. O.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2021</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.1016/j.rsma.2021.102056" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

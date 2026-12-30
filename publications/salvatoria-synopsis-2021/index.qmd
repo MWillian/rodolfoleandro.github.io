@@ -1,0 +1,14 @@
+---
+title: "A synopsis of Salvatoria McIntosh, 1885 (Annelida: Syllidae: Exogoninae) from Brazilian coastal and oceanic waters"
+description: "Sinopse do gênero Salvatoria em águas costeiras e oceânicas brasileiras com descrição de três novas espécies."
+date: "2021-04-22"
+categories: [Taxonomia, Syllidae, Brasil]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Periódico:</strong> <span class="text-muted">PLOS ONE</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Nascimento, R. L., Fukuda, M. V., Paresque, K., Nogueira, J. M. M., Paiva, P. C.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2021</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.1371/journal.pone.0250472" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

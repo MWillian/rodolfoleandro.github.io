@@ -1,0 +1,14 @@
+---
+title: "The marine annelid trait manifesto: A call to rethink functional traits for ecological and conservation research"
+description: "Chamada para repensar o uso de atributos funcionais de anelídeos marinhos em pesquisas ecológicas e de conservação."
+date: "2026-02-01"
+categories: [Preprint, Diversidade Funcional, Polychaeta, Conservação]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Tipo:</strong> <span class="text-muted">Preprint (EcoEvoRxiv)</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Mendes, S., de Paiva, P., Cotta, M., Nascimento, R.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2026</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.32942/X2938G" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o preprint completo</a></p>

@@ -6,10 +6,11 @@ categories: [Bibliometria, Zoologia, Brasil]
 ---
 
 <ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-journal-bookmark-fill text-primary"></i> <strong>Periódico:</strong> <span class="text-muted">Ocean and Coastal Research</span></li>
-  <li><i class="bi bi-people-fill text-primary"></i> <strong>Autores:</strong> <span class="text-muted">Nascimento, R. L., Mendes, S., Vital, M. V. C., Paiva, P. C.</span></li>
+  <li><strong>Periódico:</strong> <span class="text-muted">Ocean and Coastal Research</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Nascimento, R. L., Mendes, S., Vital, M. V. C., Paiva, P. C.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2024</span></li>
 </ul>
 
 Este artigo apresenta um panorama histórico e atual das pesquisas com poliquetas no Brasil, identificando tendências, principais instituições e lacunas de conhecimento.
 
-<p class="mt-4"><a href="https://doi.org/10.1590/2675-2824072.23018rlns" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>
+<p class="mt-4"><a href="https://doi.org/10.1590/2675-2824072.23105" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>
