@@ -5,3 +5,6 @@
 .RData
 .Ruserdata
 **/*.quarto_ipynb
+plan/info.md
+plan/prompt.md
+plan/roteiro.md
