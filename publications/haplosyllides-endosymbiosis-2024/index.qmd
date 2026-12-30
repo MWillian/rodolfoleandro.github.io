@@ -1,9 +1,12 @@
----
+﻿---
 title: "Together till the end: endosymbiosis of the annelid Haplosyllides floridana in the giant barrel-shaped sponge Xestospongia muta throughout the Tropical Atlantic"
 description: "Endossimbiose do anelídeo Haplosyllides floridana na esponja gigante Xestospongia muta ao longo do Atlântico Tropical."
 date: "2024-06-01"
 categories: [Simbiose, Polychaeta, Zoologia]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Journal of the Marine Biological Association of the United Kingdom</span></li>

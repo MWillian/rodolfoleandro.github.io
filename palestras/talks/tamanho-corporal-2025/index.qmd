@@ -3,15 +3,25 @@ title: "Evolução do Tamanho Corporal em Syllidae"
 description: "Apresentação oral sobre os mecanismos evolutivos que moldam o tamanho desses anelídeos."
 date: "2025-05-10"
 categories: [Simpósio, Zoologia, Evolução]
+image: "../../../img/talk-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da palestra.](../../../img/talk-placeholder.svg){fig-alt="Imagem da palestra em breve" .img-fluid .rounded .mb-4}
 
 ### Resumo
 
-Nesta palestra apresentada no **IV Simpósio Brasileiro de Polychaeta**, discuti os mecanismos subjacentes à evolução do tamanho corporal na família Syllidaec. O trabalho investiga como pressões seletivas e atributos biológicos influenciam a diversidade morfológica deste grupo.
+Nesta palestra apresentada no **IV Simpósio Brasileiro de Polychaeta**, discuti os mecanismos subjacentes à evolução do tamanho corporal na família Syllidae, investigando como pressões seletivas e atributos biológicos influenciam a diversidade morfológica do grupo.
 
-<h5 class="text-primary mt-4"><i class="bi bi-pin-angle-fill"></i> Principais Pontos</h5>
-<ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Análise de tendências evolutivas em Syllidae.</span></li>
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Relação entre morfologia e filogenia.</span></li>
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Contribuição para o entendimento da disparidade morfológica no grupo.</span></li>
-</ul>  
+### Principais Pontos
+
+- Análise de tendências evolutivas em Syllidae.
+- Relação entre morfologia e filogenia.
+- Contribuição para o entendimento da disparidade morfológica no grupo.
+
+### Ficha do Evento
+
+<ul class="list-unstyled mt-3" style="line-height: 1.8;">
+  <li><strong>Formato:</strong> <span class="text-muted">Apresentação oral</span></li>
+  <li><strong>Evento:</strong> <span class="text-muted">IV Simpósio Brasileiro de Polychaeta</span></li>
+  <li><strong>Local:</strong> <span class="text-muted">Niterói, RJ</span></li>
+</ul>

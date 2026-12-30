@@ -1,9 +1,12 @@
----
+﻿---
 title: "Bem-vindo ao meu novo espaço de pesquisa e divulgação"
 description: "Por que criei este blog para compartilhar bastidores da taxonomia marinha, análises em R e ciência aberta."
 date: "2026-12-30"
 categories: [Divulgação Científica, Biodiversidade Marinha, Ciência Aberta]
+image: "../../../img/blog-placeholder.svg"
 ---
+
+![Espaço reservado para imagem do post.](../../../img/blog-placeholder.svg){fig-alt="Imagem do post em breve" .img-fluid .rounded .mb-4}
 
 Olá! Este é o primeiro post do meu site e blog pessoal. A ideia deste espaço é reunir, em um só lugar, reflexões sobre biodiversidade marinha, bastidores de expedições e coletas, notas técnicas sobre **R** e estatística aplicada à ecologia, além de novidades sobre projetos de pesquisa e divulgação científica.
 

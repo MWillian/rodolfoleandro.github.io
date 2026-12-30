@@ -5,7 +5,7 @@ listing:
   - id: publicacoes
     contents: "*/index.qmd"
     type: default
-    fields: [date, title, description, categories]
+    fields: [image, date, title, description, categories]
     sort: "date desc"
     categories: true
     sort-ui: true

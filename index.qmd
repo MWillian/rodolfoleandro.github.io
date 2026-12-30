@@ -32,7 +32,7 @@ listing:
     type: grid
     grid-columns: 3
     max-items: 3
-    fields: [date, title, description, categories]
+    fields: [image, date, title, description, categories]
 
 page-layout: full
 

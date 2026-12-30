@@ -1,9 +1,12 @@
----
+﻿---
 title: "Macroalgae morphological complexity affects the functional diversity of epifaunal annelid assemblages"
 description: "Como a complexidade morfológica de macroalgas influencia a diversidade funcional de assembleias de anelídeos epifaunais."
 date: "2026-07-01"
 categories: [Diversidade Funcional, Polychaeta, Ecologia Marinha]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Hydrobiologia</span></li>

@@ -1,9 +1,12 @@
----
+﻿---
 title: "Ciência aberta e fluxos reproduzíveis em R para Ecologia"
 description: "Boas práticas para organizar dados ecológicos, scripts de análise e relatórios dinâmicos com Quarto."
 date: "2026-12-15"
 categories: [Linguagem R, Reprodutibilidade, Ciência de Dados]
+image: "../../../img/blog-placeholder.svg"
 ---
+
+![Espaço reservado para imagem do post.](../../../img/blog-placeholder.svg){fig-alt="Imagem do post em breve" .img-fluid .rounded .mb-4}
 
 A reprodutibilidade computacional é um dos pilares da ciência moderna. Quando analisamos comunidades bentônicas ou modelos filogenéticos comparativos, garantir que outra pessoa (ou o nosso "eu do futuro") consiga reexecutar exatamente os mesmos passos faz toda a diferença.
 

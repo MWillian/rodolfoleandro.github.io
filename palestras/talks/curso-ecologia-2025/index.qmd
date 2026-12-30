@@ -3,15 +3,24 @@ title: "Ecologia e Biogeografia de Anelídeos Marinhos"
 description: "Curso ministrado sobre a sistematização do conhecimento e avanços da pesquisa no Brasil."
 date: "2025-03-20"
 categories: [Curso, Pós-Graduação, Macroecologia]
+image: "../../../img/talk-placeholder.svg"
 ---
 
-### Detalhes do Curso
+![Espaço reservado para imagem do curso.](../../../img/talk-placeholder.svg){fig-alt="Imagem do curso em breve" .img-fluid .rounded .mb-4}
 
-Este curso de curta duração abordou a **Ecologia de Comunidades, Macroecologia e Biogeografia de Anelídeos Marinhos**. O objetivo foi sistematizar o conhecimento atual e discutir os avanços recentes da área a partir de estudos realizados no litoral brasileiro.
+### Resumo
 
-<h5 class="text-primary mt-4"><i class="bi bi-card-list"></i> Tópicos Abordados</h5>
-<ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Estrutura de comunidades bentônicas.</span></li>
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Padrões biogeográficos no Atlântico Sul.</span></li>
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Métodos avançados em macroecologia marinha.</span></li>
-</ul>  
+Este curso de curta duração abordou a **Ecologia de Comunidades, Macroecologia e Biogeografia de Anelídeos Marinhos**, sistematizando o conhecimento atual e discutindo avanços recentes a partir de estudos realizados no litoral brasileiro.
+
+### Principais Pontos
+
+- Estrutura de comunidades bentônicas.
+- Padrões biogeográficos no Atlântico Sul.
+- Métodos quantitativos em macroecologia marinha.
+
+### Ficha do Evento
+
+<ul class="list-unstyled mt-3" style="line-height: 1.8;">
+  <li><strong>Formato:</strong> <span class="text-muted">Curso de curta duração</span></li>
+  <li><strong>Público:</strong> <span class="text-muted">Pós-graduação</span></li>
+</ul>

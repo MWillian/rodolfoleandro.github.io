@@ -3,7 +3,10 @@ title: "Polychaete research in Brazil: a bibliometric analysis"
 description: "Análise bibliométrica abrangente sobre a produção científica relacionada a poliquetas no Brasil."
 date: "2024-01-15"
 categories: [Bibliometria, Zoologia, Brasil]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Ocean and Coastal Research</span></li>

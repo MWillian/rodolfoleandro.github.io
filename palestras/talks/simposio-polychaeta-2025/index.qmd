@@ -3,17 +3,25 @@ title: "IV Simpósio Brasileiro de Polychaeta"
 description: "Apresentação sobre os mecanismos subjacentes à evolução do tamanho corporal em Syllidae."
 date: "2025-05-10"
 categories: [Simpósio, Zoologia, Evolução]
+image: "../../../img/talk-placeholder.svg"
 ---
 
-### Detalhes da Apresentação
+![Espaço reservado para imagem do simpósio.](../../../img/talk-placeholder.svg){fig-alt="Imagem do simpósio em breve" .img-fluid .rounded .mb-4}
 
-No **IV Simpósio Brasileiro de Polychaeta**, realizado em Niterói, apresentei o trabalho *"Desvendando os Mecanismos Subjacentes à Evolução do Tamanho Corporal em Syllidae"*.
+### Resumo
 
-Além da apresentação oral, participei da organização do evento e atuei como avaliador ad hoc de estudos nas áreas de Ecologia e Sistemática.
+No **IV Simpósio Brasileiro de Polychaeta**, realizado em Niterói, apresentei o trabalho *"Desvendando os Mecanismos Subjacentes à Evolução do Tamanho Corporal em Syllidae"*. Além da apresentação oral, participei da organização do evento e atuei como avaliador ad hoc de estudos nas áreas de Ecologia e Sistemática.
 
-<h5 class="text-primary mt-4"><i class="bi bi-card-list"></i> Tópicos Abordados</h5>
-<ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Evolução morfológica em anelídeos.</span></li>
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Sistemática da família Syllidae.</span></li>
-  <li><i class="bi bi-check2-circle text-primary"></i> <span class="text-muted">Lacunas de conhecimento no Atlântico Sudoeste.</span></li>
-</ul>  
+### Principais Pontos
+
+- Evolução morfológica em anelídeos.
+- Sistemática da família Syllidae.
+- Lacunas de conhecimento no Atlântico Sudoeste.
+
+### Ficha do Evento
+
+<ul class="list-unstyled mt-3" style="line-height: 1.8;">
+  <li><strong>Formato:</strong> <span class="text-muted">Apresentação oral e comissão organizadora</span></li>
+  <li><strong>Evento:</strong> <span class="text-muted">IV Simpósio Brasileiro de Polychaeta</span></li>
+  <li><strong>Local:</strong> <span class="text-muted">Niterói, RJ</span></li>
+</ul>

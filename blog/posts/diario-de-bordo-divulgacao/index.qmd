@@ -1,9 +1,12 @@
----
+﻿---
 title: "Diário de Bordo: narrativas científicas na Década do Oceano"
 description: "Como a comunicação científica aproxima o cotidiano da pesquisa marinha do grande público."
 date: "2026-11-20"
 categories: [Divulgação Científica, Oceano, Podcast]
+image: "../../../img/blog-placeholder.svg"
 ---
+
+![Espaço reservado para imagem do post.](../../../img/blog-placeholder.svg){fig-alt="Imagem do post em breve" .img-fluid .rounded .mb-4}
 
 A ciência produzida nas universidades e institutos de pesquisa ganha muito mais força quando dialoga diretamente com a sociedade. Foi com essa motivação que nasceu o projeto **Diário de Bordo: Narrativas Científicas na Década do Oceano**, apoiado pelo **Instituto Serrapilheira**.
 

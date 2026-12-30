@@ -1,9 +1,12 @@
----
+﻿---
 title: "Local Environmental Habitat Templates and Hydroperiod Contingency Jointly Shape Benthic Macroinvertebrate Dynamics in Tropical Choked Coastal Lagoons"
 description: "Dinâmica de macroinvertebrados bentônicos em lagoas costeiras tropicais sob influência de templates ambientais e hidroperíodo."
 date: "2026-11-01"
 categories: [Ecologia Bentônica, Lagoas Costeiras, Macroinvertebrados]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Estuaries and Coasts</span></li>

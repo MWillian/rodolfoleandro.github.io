@@ -1,9 +1,12 @@
----
+﻿---
 title: "Impact assessment related to an oyster farming on the benthic environment"
 description: "Avaliação de impacto ambiental de um cultivo de ostras sobre a comunidade bentônica."
 date: "2018-01-01"
 categories: [Impacto Ambiental, Aquicultura, Ecologia Bentônica]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Boletim do Instituto de Pesca</span></li>

@@ -1,9 +1,12 @@
----
+﻿---
 title: "Seasonal upwelling and depth-driven gradients foster functional overdispersion in Southwestern Atlantic annelid assemblages"
 description: "Ressurgência sazonal e gradientes de profundidade promovendo sobredispersão funcional em assembleias de anelídeos no Atlântico Sudoeste."
 date: "2025-07-24"
 categories: [Diversidade Funcional, Atlântico Sudoeste, Polychaeta]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Marine Ecology Progress Series</span></li>
