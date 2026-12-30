@@ -1,9 +1,12 @@
----
+﻿---
 title: "The marine annelid trait manifesto: A call to rethink functional traits for ecological and conservation research"
 description: "Chamada para repensar o uso de atributos funcionais de anelídeos marinhos em pesquisas ecológicas e de conservação."
 date: "2026-02-01"
 categories: [Preprint, Diversidade Funcional, Polychaeta, Conservação]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Tipo:</strong> <span class="text-muted">Preprint (EcoEvoRxiv)</span></li>

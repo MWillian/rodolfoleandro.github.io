@@ -3,7 +3,10 @@ title: "The Fundão dam failure: Iron ore tailing impact on marine benthic macro
 description: "Estudo sobre o impacto dos rejeitos de minério de ferro na macrofauna bentônica marinha após o rompimento da barragem de Fundão."
 date: "2022-07-01"
 categories: [Ecologia Aplicada, Impacto Ambiental, Ecologia Bentônica]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Science of The Total Environment (STOTEN)</span></li>

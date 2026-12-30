@@ -1,9 +1,12 @@
----
+﻿---
 title: "Local ecological knowledge provides important conservation guidelines for a threatened seahorse species in mangrove ecosystems"
 description: "Conhecimento ecológico local como base para diretrizes de conservação de cavalos-marinhos ameaçados em manguezais."
 date: "2023-03-01"
 categories: [Conservação, Ecologia Local, Manguezais]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">Frontiers in Marine Science</span></li>

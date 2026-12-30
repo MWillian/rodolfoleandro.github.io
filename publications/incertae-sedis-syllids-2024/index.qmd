@@ -1,9 +1,12 @@
----
+﻿---
 title: "Two new ‘incertae sedis’ syllids (Annelida: Syllidae) from Brazilian oceanic islands"
 description: "Descrição de Brevicirrosyllis paulolanai e Westheidesyllis splendida em ilhas oceânicas brasileiras."
 date: "2024-03-04"
 categories: [Taxonomia, Syllidae, Ilhas Oceânicas]
+image: "../../img/publication-placeholder.svg"
 ---
+
+![Espaço reservado para imagem da publicação.](../../img/publication-placeholder.svg){fig-alt="Publicação científica" .img-fluid .rounded .mb-4}
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Periódico:</strong> <span class="text-muted">European Journal of Taxonomy</span></li>
