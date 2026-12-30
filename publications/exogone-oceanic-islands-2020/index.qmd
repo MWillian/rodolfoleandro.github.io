@@ -1,0 +1,14 @@
+---
+title: "Exogone Ørsted, 1845 (Annelida: Syllidae: Exogoninae) from Brazilian oceanic islands, with description of a new species and notes on possible hidden diversity in the genus"
+description: "Descrição de Exogone rocas e notas sobre diversidade oculta em ilhas oceânicas brasileiras."
+date: "2020-05-13"
+categories: [Taxonomia, Syllidae, Ilhas Oceânicas]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Periódico:</strong> <span class="text-muted">Marine Biodiversity</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Nascimento, R. L., Fukuda, M. V., Paiva, P. C.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2020</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.1007/s12526-020-01055-x" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

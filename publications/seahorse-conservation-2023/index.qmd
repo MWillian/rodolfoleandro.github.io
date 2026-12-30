@@ -1,0 +1,14 @@
+---
+title: "Local ecological knowledge provides important conservation guidelines for a threatened seahorse species in mangrove ecosystems"
+description: "Conhecimento ecológico local como base para diretrizes de conservação de cavalos-marinhos ameaçados em manguezais."
+date: "2023-03-01"
+categories: [Conservação, Ecologia Local, Manguezais]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Periódico:</strong> <span class="text-muted">Frontiers in Marine Science</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Ternes, M. L. F., Freret-Meurer, N. V., Nascimento, R. L., Vidal, M. D., Giarrizzo, T.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2023</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.3389/fmars.2023.1139368" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

@@ -1,0 +1,14 @@
+---
+title: "Two new sponge-associated Branchiosyllis (Annelida: Syllidae: Syllinae) from Northeastern Brazil"
+description: "Descrição de Branchiosyllis belchiori e Branchiosyllis gonzaguinhai associadas a esponjas no Nordeste do Brasil."
+date: "2019-03-20"
+categories: [Taxonomia, Syllidae, Simbiose]
+---
+
+<ul class="list-unstyled" style="line-height: 1.8;">
+  <li><strong>Periódico:</strong> <span class="text-muted">Zootaxa</span></li>
+  <li><strong>Autores:</strong> <span class="text-muted">Nascimento, R. L., Fukuda, M. V., de Paiva, P. C.</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2019</span></li>
+</ul>
+
+<p class="mt-4"><a href="https://doi.org/10.11646/zootaxa.4568.2.6" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>
