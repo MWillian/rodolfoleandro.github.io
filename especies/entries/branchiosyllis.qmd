@@ -3,7 +3,10 @@ title: "Branchiosyllis spp."
 description: "Descrição de Branchiosyllis belchiori e Branchiosyllis gonzaguinhai associadas a esponjas no Nordeste do Brasil."
 date: "2019-03-22"
 categories: [Annelida, Syllidae, Taxonomia, Atlântico Sul]
+image: "../../img/species-placeholder.svg"
 ---
+
+![Espaço reservado para fotografia ou ilustração de *Branchiosyllis* spp.](../../img/species-placeholder.svg){fig-alt="Imagem da espécie em breve" .img-fluid .rounded .mb-4}
 
 ### Resumo do Descobrimento
 
@@ -14,10 +17,13 @@ Em trabalho publicado na revista *Zootaxa*, foram descritas duas novas espécies
 - ***Branchiosyllis belchiori*** Nascimento, Fukuda & Paiva, 2019 — Nordeste do Brasil
 - ***Branchiosyllis gonzaguinhai*** Nascimento, Fukuda & Paiva, 2019 — Nordeste do Brasil
 
+### Ficha Técnica
+
 <ul class="list-unstyled mt-3" style="line-height: 1.8;">
-  <li><i class="bi bi-geo-alt-fill text-primary"></i> <strong>Localidade-tipo:</strong> <span class="text-muted">Nordeste do Brasil</span></li>
-  <li><i class="bi bi-droplet-fill text-primary"></i> <strong>Hospedeiros:</strong> <span class="text-muted">Esponjas marinhas (Porifera)</span></li>
-  <li><i class="bi bi-journal-bookmark-fill text-primary"></i> <strong>Publicação:</strong> <span class="text-muted">Zootaxa</span></li>
+  <li><strong>Localidade-tipo:</strong> <span class="text-muted">Nordeste do Brasil</span></li>
+  <li><strong>Hospedeiros:</strong> <span class="text-muted">Esponjas marinhas (Porifera)</span></li>
+  <li><strong>Abordagem:</strong> <span class="text-muted">Taxonomia morfológica detalhada</span></li>
+  <li><strong>Publicação:</strong> <span class="text-muted">Zootaxa</span></li>
 </ul>
 
-<p class="mt-4"><a href="https://doi.org/10.11646/zootaxa.4568.2.6" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>
+<p class="mt-4"><a href="https://doi.org/10.11646/zootaxa.4568.2.6" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

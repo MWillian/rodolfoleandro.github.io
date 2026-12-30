@@ -3,7 +3,10 @@ title: "Exogone rocas sp. nov."
 description: "Descrição de Exogone rocas e notas sobre diversidade oculta no gênero Exogone em ilhas oceânicas brasileiras."
 date: "2020-05-13"
 categories: [Annelida, Syllidae, Exogoninae, Ilhas Oceânicas]
+image: "../../img/species-placeholder.svg"
 ---
+
+![Espaço reservado para fotografia ou ilustração de *Exogone rocas*.](../../img/species-placeholder.svg){fig-alt="Imagem da espécie em breve" .img-fluid .rounded .mb-4}
 
 ### Resumo do Descobrimento
 
@@ -13,10 +16,12 @@ Este trabalho, publicado na *Marine Biodiversity*, foca no gênero *Exogone* Ør
 
 - ***Exogone rocas*** Nascimento, Fukuda & Paiva, 2020 — Atol das Rocas / Ilhas oceânicas brasileiras
 
+### Ficha Técnica
+
 <ul class="list-unstyled mt-3" style="line-height: 1.8;">
-  <li><i class="bi bi-geo-alt-fill text-primary"></i> <strong>Foco Geográfico:</strong> <span class="text-muted">Atol das Rocas e ilhas oceânicas brasileiras</span></li>
-  <li><i class="bi bi-patch-check-fill text-primary"></i> <strong>Contribuição:</strong> <span class="text-muted">Descrição taxonômica e análise de diversidade oculta</span></li>
-  <li><i class="bi bi-journal-bookmark-fill text-primary"></i> <strong>Publicação:</strong> <span class="text-muted">Marine Biodiversity</span></li>
+  <li><strong>Localidade-tipo:</strong> <span class="text-muted">Atol das Rocas e ilhas oceânicas brasileiras</span></li>
+  <li><strong>Contribuição:</strong> <span class="text-muted">Descrição taxonômica e análise de diversidade oculta</span></li>
+  <li><strong>Publicação:</strong> <span class="text-muted">Marine Biodiversity</span></li>
 </ul>
 
-<p class="mt-4"><a href="https://doi.org/10.1007/s12526-020-01055-x" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>
+<p class="mt-4"><a href="https://doi.org/10.1007/s12526-020-01055-x" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>

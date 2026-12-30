@@ -3,9 +3,12 @@ title: "Salvatoria spp. (Sinopse)"
 description: "Sinopse de Salvatoria McIntosh, 1885 com descrição de três novas espécies em águas costeiras e oceânicas do Brasil."
 date: "2021-04-22"
 categories: [Annelida, Syllidae, Exogoninae, Brasil]
+image: "../../img/species-placeholder.svg"
 ---
 
-### Resumo da Contribuição
+![Espaço reservado para fotografia ou ilustração de *Salvatoria* spp.](../../img/species-placeholder.svg){fig-alt="Imagem da espécie em breve" .img-fluid .rounded .mb-4}
+
+### Resumo do Descobrimento
 
 Publicado na *PLOS ONE*, este trabalho apresenta uma sinopse abrangente do gênero *Salvatoria* McIntosh, 1885 para as águas costeiras e oceânicas do Brasil, incluindo novas combinações e a descrição formal de **três novas espécies**.
 
@@ -15,10 +18,12 @@ Publicado na *PLOS ONE*, este trabalho apresenta uma sinopse abrangente do gêne
 - ***Salvatoria nitiduloides*** Nascimento, Fukuda, Paresque, Nogueira & Paiva, 2021 — Ilha da Trindade
 - ***Salvatoria ypsiloides*** Nascimento, Fukuda, Paresque, Nogueira & Paiva, 2021 — Fernando de Noronha e Bacia de Campos
 
+### Ficha Técnica
+
 <ul class="list-unstyled mt-3" style="line-height: 1.8;">
-  <li><i class="bi bi-map-fill text-primary"></i> <strong>Abrangência:</strong> <span class="text-muted">Águas costeiras e oceânicas brasileiras</span></li>
-  <li><i class="bi bi-diagram-3-fill text-primary"></i> <strong>Gênero:</strong> <span class="text-muted">Salvatoria McIntosh, 1885</span></li>
-  <li><i class="bi bi-journal-bookmark-fill text-primary"></i> <strong>Publicação:</strong> <span class="text-muted">PLOS ONE</span></li>
+  <li><strong>Localidade-tipo:</strong> <span class="text-muted">Águas costeiras e oceânicas brasileiras</span></li>
+  <li><strong>Gênero:</strong> <span class="text-muted">Salvatoria McIntosh, 1885</span></li>
+  <li><strong>Publicação:</strong> <span class="text-muted">PLOS ONE</span></li>
 </ul>
 
-<p class="mt-4"><a href="https://doi.org/10.1371/journal.pone.0250472" class="btn btn-outline-primary btn-sm" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Acesse o artigo completo</a></p>
+<p class="mt-4"><a href="https://doi.org/10.1371/journal.pone.0250472" class="btn btn-outline-primary btn-sm" target="_blank">Acesse o artigo completo</a></p>
