@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Imagem da espécie em breve">
+  <defs>
+    <linearGradient id="oceanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0277bd" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00838f" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="12" fill="url(#oceanBg)" stroke="#0277bd" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M0 330 Q 200 290 400 330 T 800 330 L 800 450 L 0 450 Z" fill="#0277bd" fill-opacity="0.10"/>
+  <path d="M0 365 Q 200 335 400 365 T 800 365 L 800 450 L 0 450 Z" fill="#0277bd" fill-opacity="0.12"/>
+  <circle cx="400" cy="185" r="46" fill="none" stroke="#0277bd" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="400" y="193" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#0277bd" fill-opacity="0.75">Polychaeta</text>
+  <text x="400" y="268" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#0277bd" fill-opacity="0.85">Imagem da espécie (em breve)</text>
+</svg>
