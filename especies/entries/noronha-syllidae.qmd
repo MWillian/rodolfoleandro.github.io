@@ -1,9 +1,8 @@
----
+﻿---
 title: "Syllidae de Fernando de Noronha"
 description: "Levantamento taxonômico resultando em 10 novas espécies para o arquipélago."
 date: "2018-10-23"
 categories: [Annelida, Fernando de Noronha, Expedição, Biodiversidade]
-image: "https://via.placeholder.com/400x300?text=Fernando+de+Noronha"
 ---
 
 ### Resumo do Descobrimento

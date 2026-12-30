@@ -1,9 +1,8 @@
----
+﻿---
 title: "The Fundão dam failure: Iron ore tailing impact on marine benthic macrofauna"
 description: "Estudo sobre o impacto dos rejeitos de minério de ferro na macrofauna bentônica marinha após o maior desastre ambiental do Brasil."
 date: "2022-07-01"
 categories: [Ecologia Aplicada, Impacto Ambiental, Marine Benthos]
-image: "https://via.placeholder.com/400x300?text=Impacto+Ambiental"
 ---
 
 <ul class="list-unstyled" style="line-height: 1.8;">

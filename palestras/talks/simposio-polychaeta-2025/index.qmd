@@ -1,14 +1,13 @@
----
+﻿---
 title: "IV Simpósio Brasileiro de Polychaeta"
 description: "Apresentação sobre os mecanismos subjacentes à evolução do tamanho corporal em Syllidae."
 date: "2025-05-10"
 categories: [Simpósio, Zoologia, Evolução]
-image: "https://via.placeholder.com/400x300?text=Evolução+Syllidae"
 ---
 
 ### Detalhes da Apresentação
 
-No **IV Simpósio Brasileiro de Polychaeta**, realizado em Niterói, apresentei o trabalho "Desvendando os Mecanismos Subjacentes à Evolução do Tamanho Corporal em Syllidae.
+No **IV Simpósio Brasileiro de Polychaeta**, realizado em Niterói, apresentei o trabalho *"Desvendando os Mecanismos Subjacentes à Evolução do Tamanho Corporal em Syllidae"*.
 
 Além da apresentação oral, participei da organização do evento e atuei como avaliador ad hoc de estudos nas áreas de Ecologia e Sistemática.
 

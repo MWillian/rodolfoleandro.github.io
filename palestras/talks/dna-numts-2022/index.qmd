@@ -1,9 +1,8 @@
----
+﻿---
 title: "DNA Mitocondrial em Genomas Nucleares"
 description: "Identificação de cópias de DNA mitocondrial (NUMTs) em genomas de anelídeos."
 date: "2022-10-15"
 categories: [Conferência, Genética, Annelida]
-image: "https://via.placeholder.com/400x300?text=Genética+Annelida"
 ---
 
 ### Apresentação Técnica

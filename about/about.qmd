@@ -11,7 +11,7 @@ about:
     - icon: mortarboard
       text: "Lattes"
       aria-label: "Lattes"
-      href: http://lattes.cnpq.br/4154959001863047
+      href: https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047
     - icon: person-vcard
       text: "ORCID"
       aria-label: "ORCID"
@@ -19,7 +19,11 @@ about:
     - icon: github
       text: "GitHub"
       aria-label: "GitHub"
-      href: https://github.com/rodrigo-leandro
+      href: https://github.com/Rodolfolns
+    - icon: binoculars
+      text: "iNaturalist"
+      aria-label: "iNaturalist"
+      href: https://www.inaturalist.org/people/6611462
     - icon: linkedin
       text: "LinkedIn"
       aria-label: "LinkedIn"

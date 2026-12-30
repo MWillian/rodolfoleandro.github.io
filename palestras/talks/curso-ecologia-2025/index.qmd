@@ -1,9 +1,8 @@
----
+﻿---
 title: "Ecologia e Biogeografia de Anelídeos Marinhos"
 description: "Curso ministrado sobre a sistematização do conhecimento e avanços da pesquisa no Brasil."
 date: "2025-03-20"
 categories: [Curso, Pós-Graduação, Macroecologia]
-image: "https://via.placeholder.com/400x300?text=Curso+Ecologia"
 ---
 
 ### Detalhes do Curso

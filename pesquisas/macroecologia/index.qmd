@@ -1,7 +1,6 @@
----
+﻿---
 title: "Macroecologia e Biogeografia"
 description: "Padrões de biodiversidade e processos que governam a dimensionalidade de comunidades."
-image: "https://via.placeholder.com/400x300?text=Macroecologia"
 categories: [Macroecologia, Biogeografia, Atlântico]
 ---
 
