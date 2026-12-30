@@ -13,9 +13,15 @@
   transition: all 0.2s ease-in-out;
 }
 
-.about-link:hover {
-  background-color: rgba(30, 136, 229, 0.12);
-  color: #1e88e5 !important;
+body.quarto-light .about-link:hover {
+  background-color: rgba(2, 119, 189, 0.12);
+  color: #0277bd !important;
+  border-radius: 4px;
+}
+
+body.quarto-dark .about-link:hover {
+  background-color: rgba(79, 195, 247, 0.14);
+  color: #4fc3f7 !important;
   border-radius: 4px;
 }
 

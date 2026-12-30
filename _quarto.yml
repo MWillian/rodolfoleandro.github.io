@@ -30,14 +30,16 @@ website:
         href: about/about.qmd
       - text: "Blog"
         href: blog/index.qmd
-      - text: "Novas Espécies"
-        href: especies/index.qmd
       - text: "Pesquisa"
         href: pesquisas/index.qmd
-      - text: "Publicações"
-        href: publications/index.qmd
-      - text: "Palestras"
-        href: palestras/index.qmd
+      - text: "Produção"
+        menu:
+          - text: "Publicações"
+            href: publications/index.qmd
+          - text: "Novas Espécies"
+            href: especies/index.qmd
+          - text: "Palestras & Cursos"
+            href: palestras/index.qmd
       - text: "Ensino & Orientações"
         href: ensino/index.qmd
       - text: "CV"

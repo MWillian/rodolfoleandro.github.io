@@ -46,8 +46,8 @@ Atualmente, sou **Jovem Pesquisador Fluminense (FAPERJ)** vinculado ao Departame
 
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Doutorado em Biodiversidade e Biologia Evolutiva</strong> &bull; 2015–2019 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Taxonomia e sistemática de <em>Syllidae</em> em ilhas oceânicas brasileiras</span></li>
-  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Mestrado em Diversidade Biológica e Conservação nos Trópicos</strong> &bull; 2015 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
-  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Bacharelado em Ciências Biológicas</strong> &bull; 2013 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Mestrado em Diversidade Biológica e Conservação nos Trópicos</strong> &bull; 2013–2015 (obtenção em 2016) <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Bacharelado em Ciências Biológicas</strong> &bull; 2009–2012 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
 </ul>
 
 ::::
