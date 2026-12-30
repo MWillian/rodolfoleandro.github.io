@@ -54,12 +54,12 @@ Atualmente, sou **Jovem Pesquisador Fluminense (FAPERJ)** vinculado ao Departame
 
 ---
 
-## Pós-Doutorado & Trajetória Profissional
+## Trajetória Profissional
 
 <ul class="list-unstyled" style="line-height: 1.9;">
-  <li><i class="bi bi-award-fill text-primary"></i> <strong>Jovem Pesquisador Fluminense (FAPERJ) &amp; Instituto Serrapilheira</strong> &bull; 2024–atual <br> <span class="text-muted">Universidade Federal Fluminense (UFF) — Selecionado na chamada conjunta Serrapilheira/FAPERJ para investigar padrões de biodiversidade e dimensionalidade de comunidades marinhas costeiras com grandes conjuntos de dados.</span></li>
-  <li><i class="bi bi-award-fill text-primary"></i> <strong>Pós-Doutorado Nota 10 (FAPERJ)</strong> &bull; 2022–2024 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Macroecologia, diversidade funcional e sistemática de anelídeos marinhos no Atlântico Sudoeste.</span></li>
-  <li><i class="bi bi-water text-primary"></i> <strong>Pesquisador — Rede Rio Doce Mar / PMBA</strong> &bull; 2020–2021 <br> <span class="text-muted">Monitoramento dos impactos dos rejeitos de minério de ferro do rompimento da barragem de Fundão (Mariana-MG) sobre a macrofauna bentônica da plataforma continental marinha.</span></li>
+  <li><strong>Jovem Pesquisador Fluminense (FAPERJ) &amp; Instituto Serrapilheira</strong> &bull; 2024–atual <br> <span class="text-muted">Universidade Federal Fluminense (UFF) — Selecionado na chamada conjunta Serrapilheira/FAPERJ para investigar padrões de biodiversidade e dimensionalidade de comunidades marinhas costeiras com grandes conjuntos de dados.</span></li>
+  <li><strong>Pós-Doutorado Nota 10 (FAPERJ)</strong> &bull; 2022–2024 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Macroecologia, diversidade funcional e sistemática de anelídeos marinhos no Atlântico Sudoeste.</span></li>
+  <li><strong>Pesquisador — Rede Rio Doce Mar / PMBA</strong> &bull; 2020–2021 <br> <span class="text-muted">Monitoramento dos impactos dos rejeitos de minério de ferro do rompimento da barragem de Fundão (Mariana-MG) sobre a macrofauna bentônica da plataforma continental marinha.</span></li>
 </ul>
 
 ---
@@ -71,7 +71,7 @@ Atualmente, sou **Jovem Pesquisador Fluminense (FAPERJ)** vinculado ao Departame
 ::: {.g-col-12 .g-col-md-4}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body}
-### <i class="bi bi-bug-fill text-primary"></i> Taxonomia & Evolução
+### Taxonomia & Evolução
 Descrição de novas espécies, revisão de gêneros e estudo da evolução morfológica e diversidade oculta de **Polychaeta** (especialmente *Syllidae*) na costa e em ilhas oceânicas do Brasil.
 :::
 :::
@@ -80,7 +80,7 @@ Descrição de novas espécies, revisão de gêneros e estudo da evolução morf
 ::: {.g-col-12 .g-col-md-4}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body}
-### <i class="bi bi-graph-up text-primary"></i> Ecologia & Impacto
+### Ecologia & Impacto
 Ecologia teórica de comunidades, diversidade funcional, biogeografia marinha e avaliação de impactos ambientais em ecossistemas costeiros e lagoas tropicais.
 :::
 :::
@@ -89,7 +89,7 @@ Ecologia teórica de comunidades, diversidade funcional, biogeografia marinha e 
 ::: {.g-col-12 .g-col-md-4}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body}
-### <i class="bi bi-code-slash text-primary"></i> Dados & Ciência Aberta
+### Dados & Ciência Aberta
 Análise quantitativa de biodiversidade em **R** e **Python**, métodos filogenéticos comparativos e atuação como embaixador da **Rede Brasileira de Reprodutibilidade (2026–2027)**.
 :::
 :::
@@ -117,11 +117,11 @@ Ao longo da minha pesquisa taxonômica, contribuí para a descoberta, descriçã
 ## Produções Científicas de Destaque
 
 <ul class="list-unstyled" style="line-height: 1.9;">
-  <li><i class="bi bi-journal-text text-primary"></i> <strong>Estuaries and Coasts (2026):</strong> <em>Local Environmental Habitat Templates and Hydroperiod Contingency Jointly Shape Benthic Macroinvertebrate Dynamics in Tropical Choked Coastal Lagoons</em> — <a href="https://doi.org/10.1007/s12237-026-01827-x" target="_blank">DOI</a></li>
-  <li><i class="bi bi-journal-text text-primary"></i> <strong>Hydrobiologia (2026):</strong> <em>Macroalgae morphological complexity affects the functional diversity of epifaunal annelid assemblages</em> — <a href="https://doi.org/10.1007/s10750-026-06176-1" target="_blank">DOI</a></li>
-  <li><i class="bi bi-journal-text text-primary"></i> <strong>Marine Ecology Progress Series (2025):</strong> <em>Seasonal upwelling and depth-driven gradients foster functional overdispersion in Southwestern Atlantic annelid assemblages</em> — <a href="https://doi.org/10.3354/meps14896" target="_blank">DOI</a></li>
-  <li><i class="bi bi-journal-text text-primary"></i> <strong>Ocean and Coastal Research (2024):</strong> <em>Polychaete research in Brazil: a bibliometric analysis</em> — <a href="https://doi.org/10.1590/2675-2824072.23105" target="_blank">DOI</a></li>
-  <li><i class="bi bi-journal-text text-primary"></i> <strong>Science of The Total Environment (2022):</strong> <em>The Fundão dam failure: Iron ore tailing impact on marine benthic macrofauna</em> — <a href="https://doi.org/10.1016/j.scitotenv.2022.156205" target="_blank">DOI</a></li>
+  <li><strong>Estuaries and Coasts (2026):</strong> <em>Local Environmental Habitat Templates and Hydroperiod Contingency Jointly Shape Benthic Macroinvertebrate Dynamics in Tropical Choked Coastal Lagoons</em> — <a href="https://doi.org/10.1007/s12237-026-01827-x" target="_blank">DOI</a></li>
+  <li><strong>Hydrobiologia (2026):</strong> <em>Macroalgae morphological complexity affects the functional diversity of epifaunal annelid assemblages</em> — <a href="https://doi.org/10.1007/s10750-026-06176-1" target="_blank">DOI</a></li>
+  <li><strong>Marine Ecology Progress Series (2025):</strong> <em>Seasonal upwelling and depth-driven gradients foster functional overdispersion in Southwestern Atlantic annelid assemblages</em> — <a href="https://doi.org/10.3354/meps14896" target="_blank">DOI</a></li>
+  <li><strong>Ocean and Coastal Research (2024):</strong> <em>Polychaete research in Brazil: a bibliometric analysis</em> — <a href="https://doi.org/10.1590/2675-2824072.23105" target="_blank">DOI</a></li>
+  <li><strong>Science of The Total Environment (2022):</strong> <em>The Fundão dam failure: Iron ore tailing impact on marine benthic macrofauna</em> — <a href="https://doi.org/10.1016/j.scitotenv.2022.156205" target="_blank">DOI</a></li>
 </ul>
 
 [Ver lista completa de publicações &rarr;](../publications/index.qmd)
