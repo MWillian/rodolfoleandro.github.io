@@ -1,0 +1,16 @@
+---
+title: "Bem-vindo ao meu novo espaço de pesquisa e divulgação"
+description: "Por que criei este blog para compartilhar bastidores da taxonomia marinha, análises em R e ciência aberta."
+date: "2026-12-30"
+categories: [Divulgação Científica, Biodiversidade Marinha, Ciência Aberta]
+---
+
+Olá! Este é o primeiro post do meu site e blog pessoal. A ideia deste espaço é reunir, em um só lugar, reflexões sobre biodiversidade marinha, bastidores de expedições e coletas, notas técnicas sobre **R** e estatística aplicada à ecologia, além de novidades sobre projetos de pesquisa e divulgação científica.
+
+## O que você vai encontrar por aqui
+
+- **Taxonomia e Sistemática de Polychaeta:** curiosidades sobre as "minhocas marinhas", desafios da descrição de novas espécies e a diversidade oculta em ilhas oceânicas brasileiras.
+- **Ciência de Dados e Reprodutibilidade:** fluxos de trabalho em R, pacotes úteis para ecologia de comunidades e práticas de ciência aberta.
+- **Extensão e Comunicação:** relatos do projeto *Diário de Bordo: Narrativas Científicas na Década do Oceano* e diálogos entre academia e sociedade.
+
+Sinta-se à vontade para explorar as demais seções do site — como [Publicações](../../publications/index.qmd), [Novas Espécies](../../especies/index.qmd) e [Ensino & Orientações](../../ensino/index.qmd) — ou acompanhar os registros de campo no [iNaturalist](https://www.inaturalist.org/people/6611462){target="_blank"}.

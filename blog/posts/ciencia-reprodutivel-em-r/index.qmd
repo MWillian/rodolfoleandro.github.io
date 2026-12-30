@@ -1,0 +1,16 @@
+---
+title: "Ciência aberta e fluxos reproduzíveis em R para Ecologia"
+description: "Boas práticas para organizar dados ecológicos, scripts de análise e relatórios dinâmicos com Quarto."
+date: "2026-12-15"
+categories: [Linguagem R, Reprodutibilidade, Ciência de Dados]
+---
+
+A reprodutibilidade computacional é um dos pilares da ciência moderna. Quando analisamos comunidades bentônicas ou modelos filogenéticos comparativos, garantir que outra pessoa (ou o nosso "eu do futuro") consiga reexecutar exatamente os mesmos passos faz toda a diferença.
+
+## Três hábitos simples que transformam um projeto
+
+1. **Estruture pastas por função:** separe dados brutos (`data-raw/`), dados tratados (`data/`), scripts (`R/`) e saídas (`output/`). Nunca edite manualmente o arquivo bruto.
+2. **Use caminhos relativos e projetos (`.Rproj` / Quarto):** evite caminhos absolutos ligados à sua máquina local.
+3. **Documente análises com Quarto:** unir texto explicativo, código em R e figuras no mesmo documento evita erros de copiar e colar e facilita a revisão por pares.
+
+Como embaixador da **Rede Brasileira de Reprodutibilidade**, pretendo compartilhar por aqui tutoriais práticos e exemplos voltados à ecologia e zoologia.
