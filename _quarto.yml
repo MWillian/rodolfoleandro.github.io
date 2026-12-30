@@ -1,6 +1,15 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "about/*.qmd"
+    - "blog/**/*.qmd"
+    - "ensino/*.qmd"
+    - "especies/**/*.qmd"
+    - "palestras/**/*.qmd"
+    - "pesquisas/*.qmd"
+    - "publications/**/*.qmd"
 
 lang: pt-BR
 
