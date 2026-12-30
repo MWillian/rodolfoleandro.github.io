@@ -1,14 +1,78 @@
 ---
-title: "Linhas de Pesquisa"
-subtitle: "Explorando a biodiversidade marinha através de múltiplas escalas e abordagens."
-listing:
-  contents: "*/index.qmd"
-  type: grid
-  fields: [title, description, categories]
-  sort: "title"
-  categories: false
-  grid-columns: 2
+title: "Pesquisa & Projetos"
+subtitle: "Eixos de atuação científica, projetos financiados e abordagens metodológicas."
 page-layout: full
+toc: true
 ---
 
-Minha pesquisa integra taxonomia clássica, ecologia de comunidades e métodos quantitativos para entender os processos que moldam a vida nos oceanos.
+Minha pesquisa integra taxonomia clássica, ecologia de comunidades e métodos quantitativos para compreender os padrões e processos que estruturam a biodiversidade marinha e costeira.
+
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body .p-4}
+### Macroecologia & Dimensionalidade de Comunidades
+
+<span class="badge bg-primary mb-2">UFF</span>
+<span class="badge bg-secondary mb-2">FAPERJ JPF &amp; Instituto Serrapilheira</span>
+
+Investigação dos fatores ambientais, espaciais e evolutivos que governam a distribuição das espécies e a dimensionalidade de comunidades marinhas costeiras ao longo do Atlântico Sudoeste, utilizando grandes conjuntos de dados de biodiversidade.
+
+- **Foco:** Diversidade funcional, ressurgência sazonal, gradientes batimétricos e complexidade de hábitat (macroalgas).
+- **Artigos relacionados:** [Diversidade funcional em macroalgas (2026)](../publications/macroalgae-functional-diversity-2026/index.qmd) &bull; [Ressurgência no Atlântico Sudoeste (2025)](../publications/upwelling-functional-overdispersion-2025/index.qmd)
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body .p-4}
+### Sistemática, Taxonomia & Evolução de Polychaeta
+
+<span class="badge bg-primary mb-2">UFRJ</span>
+<span class="badge bg-secondary mb-2">Pós-Doutorado Nota 10 / Doutorado</span>
+
+Estudo da sistemática, delimitação de complexos de espécies crípticas e evolução de caracteres morfológicos em anelídeos marinhos (**Polychaeta**), com ênfase na família **Syllidae** em ilhas oceânicas brasileiras e associações simbióticas com esponjas.
+
+- **Foco:** Descrição de novos táxons, hipóteses filogenéticas e chaves de identificação.
+- **Resultados:** [8 novas espécies descritas](../especies/index.qmd) &bull; [Endossimbiose em *Haplosyllides* (2024)](../publications/haplosyllides-endosymbiosis-2024/index.qmd)
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body .p-4}
+### Ecologia Bentônica & Impactos Ambientais
+
+<span class="badge bg-primary mb-2">Rede Rio Doce Mar / PMBA</span>
+<span class="badge bg-secondary mb-2">2020–atual</span>
+
+Avaliação de impactos antrópicos e dinâmicas ambientais sobre a macrofauna bentônica em plataformas continentais, cultivos costeiros e lagoas costeiras tropicais.
+
+- **Foco:** Impactos dos rejeitos de minério de ferro (rompimento da barragem de Fundão) e efeitos de hidroperíodo e eutrofização em lagoas costeiras.
+- **Artigos relacionados:** [Impacto da barragem de Fundão (2022)](../publications/fundao-dam-2022/index.qmd) &bull; [Lagoas costeiras tropicais (2026)](../publications/coastal-lagoons-2026/index.qmd)
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body .p-4}
+### Ciência de Dados, Bibliometria & Reprodutibilidade
+
+<span class="badge bg-primary mb-2">R &amp; Python</span>
+<span class="badge bg-secondary mb-2">Rede Brasileira de Reprodutibilidade</span>
+
+Aplicação de métodos quantitativos, síntese bibliométrica e fluxos de trabalho abertos para mapear lacunas do conhecimento da biodiversidade marinha e promover boas práticas de ciência reproduzível.
+
+- **Foco:** Delineamento amostral, métodos filogenéticos comparativos, DNA ambiental (eDNA) e cienciometria.
+- **Artigos e posts:** [Análise bibliométrica de Polychaeta no Brasil (2024)](../publications/bibliometric-analysis-2024/index.qmd) &bull; [Reprodutibilidade em R](../blog/posts/ciencia-reprodutivel-em-r/index.qmd)
+:::
+:::
+:::
+
+:::
