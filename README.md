@@ -1,46 +1,70 @@
 # Site Acadêmico & Blog — Rodolfo L. N. Silva
 
-Site pessoal construído com [Quarto](https://quarto.org) e hospedado no GitHub Pages.
+Repositório do site pessoal e acadêmico de **Rodolfo Leandro Nascimento Silva** (Ecólogo Marinho, Taxonomista de Polychaeta e Cientista de Dados), hospedado em [rodolfoleandro.github.io](https://rodolfoleandro.github.io).
+
+O projeto é construído com [Quarto](https://quarto.org) e publicado automaticamente no GitHub Pages via GitHub Actions.
 
 ---
 
-## Como criar um novo post no Blog
+## Estrutura do Repositório
 
-1. Crie uma nova pasta dentro de `blog/posts/` usando um nome curto sem espaços ou acentos (ex.: `blog/posts/expedicao-abrolhos-2027/`).
-2. Dentro dessa pasta, crie o arquivo `index.qmd` com o modelo abaixo:
-
-```markdown
----
-title: "Título do seu post"
-description: "Um resumo curto de 1 ou 2 linhas que aparece na listagem."
-date: "2027-01-15"
-categories: [Biodiversidade Marinha, Linguagem R]
-# image: capa.jpg  # (Opcional) Descomente se colocar uma imagem na mesma pasta
----
-
-Escreva aqui o conteúdo do seu post em Markdown.
-
-## Subtítulo
-
-Você pode usar listas, links, citações e até blocos de código em R!
+```text
+.
+├── _quarto.yml          # Configuração global, navbar, rodapé e tema (claro/escuro)
+├── styles.css           # Estilos customizados (tema oceânico e cards)
+├── index.qmd            # Página inicial (resumo + últimos 3 posts do blog)
+├── about/               # Trajetória, formação e destaques (about.qmd)
+├── blog/                # Blog e divulgação científica
+├── publications/        # Artigos científicos e preprints
+├── especies/            # Novas espécies e contribuições taxonômicas
+├── palestras/           # Palestras, mesas-redondas e cursos ministrados
+├── pesquisas/           # Eixos de pesquisa e projetos financiados
+├── ensino/              # Disciplinas ministradas e orientações
+├── cv.qmd               # Currículo completo
+├── contato.qmd          # Canais de contato e perfis acadêmicos
+├── img/                 # Avatar, imagens e placeholders SVG
+└── .github/workflows/   # Pipeline de build e deploy (publish.yml)
 ```
 
-3. Salve o arquivo e faça o commit/push na branch `main` (você pode inclusive criar o arquivo diretamente pela interface web do GitHub clicando em **Add file → Create new file** dentro de `blog/posts/`).
+---
 
-> As configurações padrão (`author`, idioma `pt-BR`, sumário lateral e banner) já são herdadas automaticamente de `blog/posts/_metadata.yml`.
+## Índice de Guias por Seção
+
+Cada seção baseada em listagens dinâmicas possui seu próprio `README.md` com instruções passo a passo e modelos prontos para copiar:
+
+| Seção | Onde ficam os arquivos | Guia de publicação |
+| :--- | :--- | :--- |
+| **Blog** | `blog/posts/<slug>/index.qmd` | [Guia do Blog](blog/README.md) |
+| **Publicações** | `publications/<slug>/index.qmd` | [Guia de Publicações](publications/README.md) |
+| **Novas Espécies** | `especies/entries/<nome>.qmd` | [Guia de Novas Espécies](especies/README.md) |
+| **Palestras & Cursos** | `palestras/talks/<slug>/index.qmd` | [Guia de Palestras e Cursos](palestras/README.md) |
+
+> **Páginas estáticas:** alterações em trajetória, projetos, ensino, currículo ou contato devem ser feitas diretamente nos arquivos [about/about.qmd](about/about.qmd), [pesquisas/index.qmd](pesquisas/index.qmd), [ensino/index.qmd](ensino/index.qmd), [cv.qmd](cv.qmd) e [contato.qmd](contato.qmd).
 
 ---
 
-## Como adicionar novas Publicações, Palestras ou Espécies
+## Publicação e Visualização
 
-- **Nova Publicação:** crie uma pasta em `publications/<slug>/index.qmd` seguindo o padrão dos arquivos existentes (com `title`, `description`, `date`, `categories` e link do DOI).
-- **Nova Palestra/Curso:** crie uma pasta em `palestras/talks/<slug>/index.qmd`.
-- **Nova Espécie:** crie um arquivo `especies/entries/<nome>.qmd`.
+- **Publicação automática (GitHub Pages):** o workflow em [.github/workflows/publish.yml](.github/workflows/publish.yml) compila o projeto (`quarto render`) e publica a pasta `docs/` automaticamente a cada `push` na branch `main`.
+- **Pré-visualização local (opcional):** caso tenha o [Quarto](https://quarto.org/docs/get-started/) instalado na máquina:
+  - `quarto preview` — abre um servidor local com recarregamento automático.
+  - `quarto render` — gera os arquivos HTML finais na pasta `docs/` (ignorada pelo Git).
 
 ---
 
-## Publicação Automática (GitHub Pages)
+## Como migrar para o seu próprio GitHub Pages
 
-Este repositório conta com um workflow em `.github/workflows/publish.yml`.
-- **No GitHub:** em **Settings → Pages → Build and deployment**, selecione **GitHub Actions** como *Source*. A cada `push` na branch `main`, o Quarto compila e publica o site automaticamente.
-- **Localmente (opcional):** caso tenha o Quarto instalado na máquina, execute `quarto preview` para visualizar em tempo real ou `quarto render` para gerar a pasta `docs/`.
+1. **Criar o repositório independente (sem vínculo de fork):**
+   - Faça o **fork** deste repositório para a sua conta (ou crie um repositório novo vazio na sua conta).
+   - Para que o site fique no endereço raiz `<seu-usuario>.github.io`, nomeie o repositório como **`<seu-usuario>.github.io`** (ex.: `rodolfolns.github.io`). Caso prefira manter outro nome ou usar domínio próprio, ajuste `site-url` em [_quarto.yml](_quarto.yml).
+   - Para desvincular do fork original imediatamente via terminal:
+     ```bash
+     git clone --bare <url-do-repo-original>
+     cd <nome-do-repo>.git
+     git push --mirror <url-do-seu-novo-repo>
+     ```
+2. **Ativar o GitHub Pages:**
+   - No seu repositório no GitHub, acesse **Settings → Pages → Build and deployment**.
+   - Em **Source**, selecione **GitHub Actions**.
+3. **Publicar:**
+   - A cada `push` na branch `main` (ou executando manualmente em **Actions → Publish Quarto Website → Run workflow**), o site será compilado e publicado automaticamente.
