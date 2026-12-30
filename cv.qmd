@@ -1,0 +1,62 @@
+---
+title: "Currículo"
+subtitle: "Formação acadêmica, atuação profissional, projetos e produção científica."
+page-layout: full
+toc: true
+---
+
+::: {.callout-note icon=false appearance="simple"}
+Para a lista completa e atualizada de produções, bancas e orientações, acesse o [**Currículo Lattes**](https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047){target="_blank"} ou o perfil [**ORCID**](https://orcid.org/0000-0002-2133-0880){target="_blank"}.
+:::
+
+## <i class="bi bi-briefcase-fill text-primary"></i> Atuação Atual
+
+- **Jovem Pesquisador Fluminense (JPF / FAPERJ)** — Departamento de Biologia Marinha, Universidade Federal Fluminense (UFF).
+- **Docente Colaborador** — Programa de Pós-Graduação em Biodiversidade e Biologia Evolutiva (PPGBBE), Universidade Federal do Rio de Janeiro (UFRJ).
+- **Embaixador** — Rede Brasileira de Reprodutibilidade.
+- **Coordenador** — Projeto *Diário de Bordo: Narrativas Científicas na Década do Oceano* (apoiado pelo Instituto Serrapilheira).
+
+---
+
+## <i class="bi bi-mortarboard-fill text-primary"></i> Formação Acadêmica
+
+<ul class="list-unstyled" style="line-height: 1.9;">
+  <li><strong>Doutorado em Biodiversidade e Biologia Evolutiva</strong> (2019) <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ)</span></li>
+  <li><strong>Mestrado em Diversidade Biológica e Conservação</strong> (2015) <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+  <li><strong>Bacharelado em Ciências Biológicas</strong> (2013) <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+</ul>
+
+---
+
+## <i class="bi bi-diagram-3-fill text-primary"></i> Áreas de Especialidade
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### Taxonomia & Sistemática
+Descrição de novas espécies, revisão taxonômica e evolução morfológica de anelídeos marinhos (**Polychaeta**, com ênfase em **Syllidae**).
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Macroecologia & Impacto
+Ecologia de comunidades bentônicas, diversidade funcional, biogeografia no Atlântico Sudoeste e avaliação de impactos ambientais.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Ciência de Dados & R
+Modelagem estatística, métodos filogenéticos comparativos, eDNA, bibliometria e ciência aberta reproduzível em linguagem **R**.
+:::
+
+:::
+
+---
+
+## <i class="bi bi-link-45deg text-primary"></i> Perfis e Repositórios
+
+<div class="d-flex flex-wrap gap-2 mt-3">
+  <a href="https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047" class="btn btn-outline-primary" target="_blank"><i class="bi bi-mortarboard me-1"></i> Currículo Lattes</a>
+  <a href="https://orcid.org/0000-0002-2133-0880" class="btn btn-outline-primary" target="_blank"><i class="bi bi-person-vcard me-1"></i> ORCID</a>
+  <a href="https://github.com/Rodolfolns" class="btn btn-outline-primary" target="_blank"><i class="bi bi-github me-1"></i> GitHub</a>
+  <a href="https://www.inaturalist.org/people/6611462" class="btn btn-outline-primary" target="_blank"><i class="bi bi-binoculars me-1"></i> iNaturalist</a>
+  <a href="https://www.linkedin.com/in/rodolfo-leandro" class="btn btn-outline-primary" target="_blank"><i class="bi bi-linkedin me-1"></i> LinkedIn</a>
+</div>

@@ -6,6 +6,11 @@ lang: pt-BR
 
 website:
   title: "Rodolfo L. N. Silva"
+  site-url: "https://rodolfoleandro.github.io"
+  description: "Site acadêmico e blog de Rodolfo L. N. Silva — Ecólogo Marinho, Taxonomista de Polychaeta e Cientista de Dados."
+  back-to-top-navigation: true
+  open-graph: true
+  twitter-card: true
 
   navbar:
     search: true
@@ -13,17 +18,19 @@ website:
       - text: "Início"
         href: index.qmd
       - text: "Sobre"
-        href: about\about.qmd
-      - text: "Novas Espécies" 
-        href: especies\index.qmd
+        href: about/about.qmd
+      - text: "Blog"
+        href: blog/index.qmd
+      - text: "Novas Espécies"
+        href: especies/index.qmd
       - text: "Pesquisa"
-        href: pesquisas\index.qmd
+        href: pesquisas/index.qmd
       - text: "Publicações"
-        href: publications\index.qmd
-      - text: "Palestras" 
-        href: palestras\index.qmd
+        href: publications/index.qmd
+      - text: "Palestras"
+        href: palestras/index.qmd
       - text: "Ensino & Orientações"
-        href: ensino\index.qmd
+        href: ensino/index.qmd
       - text: "CV"
         href: cv.qmd
 
@@ -33,7 +40,7 @@ website:
     center:
       - icon: github
         aria-label: GitHub
-        href: https://github.com/seuirmao 
+        href: https://github.com/Rodolfolns
       - icon: person-vcard
         text: "ORCID"
         aria-label: "ORCID"
@@ -41,7 +48,11 @@ website:
       - icon: mortarboard
         text: "Lattes"
         aria-label: "Lattes"
-        href: http://lattes.cnpq.br/4154959001863047
+        href: https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047
+      - icon: binoculars
+        text: "iNaturalist"
+        aria-label: "iNaturalist"
+        href: https://www.inaturalist.org/people/6611462
       - icon: linkedin
         aria-label: LinkedIn
         href: https://www.linkedin.com/in/rodolfo-leandro

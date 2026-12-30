@@ -1,9 +1,8 @@
----
+﻿---
 title: "Polychaete research in Brazil: a bibliometric analysis"
 description: "Análise bibliométrica abrangente sobre a produção científica relacionada a poliquetas no Brasil."
 date: "2024-01-15"
 categories: [Bibliometria, Zoologia, Brasil]
-image: "https://via.placeholder.com/400x300?text=Bibliometria"
 ---
 
 <ul class="list-unstyled" style="line-height: 1.8;">

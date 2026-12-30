@@ -4,14 +4,13 @@ subtitle: "Contribuições para a taxonomia e descrição da biodiversidade mari
 listing:
   contents: entries
   type: grid
+  fields: [date, title, description, categories]
   sort: "date desc"
-  categories: false
+  categories: true
   grid-columns: 3
-  image-height: 250px
 page-layout: full
 ---
 
 A descrição de novos táxons é fundamental para compreender a evolução e garantir a conservação dos ecossistemas marinhos. Abaixo estão listadas algumas das espécies e gêneros descritos ou revisados ao longo da minha trajetória acadêmica.
 
-::: {#hero-heading}
-:::
+Para acompanhar registros fotográficos e observações de biodiversidade em campo, visite também meu perfil no [iNaturalist](https://www.inaturalist.org/people/6611462){target="_blank"}.

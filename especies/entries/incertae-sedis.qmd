@@ -1,9 +1,8 @@
----
+﻿---
 title: "Syllidae incertae sedis"
 description: "Descoberta de dois novos silídeos de posição taxonômica incerta em ilhas oceânicas brasileiras."
 date: "2024-03-04"
 categories: [Annelida, Syllidae, Novas Espécies, Taxonomia]
-image: "https://via.placeholder.com/400x300?text=Incertae+sedis"
 ---
 
 ### Resumo do Descobrimento

@@ -1,9 +1,8 @@
----
+﻿---
 title: "Exogone sp. nov."
 description: "Descrição de nova espécie e notas sobre a diversidade oculta no gênero Exogone em ilhas oceânicas."
 date: "2020-05-13"
 categories: [Annelida, Syllidae, Exogoninae, Ilhas Oceânicas]
-image: "https://via.placeholder.com/400x300?text=Exogone+sp.+nov."
 ---
 
 ### Resumo do Descobrimento

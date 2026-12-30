@@ -1,9 +1,8 @@
----
+﻿---
 title: "Sinopse do gênero Salvatoria"
 description: "Revisão e sinopse das espécies de Salvatoria McIntosh, 1885 em águas brasileiras."
 date: "2021-04-22"
 categories: [Annelida, Syllidae, Sinopse, Brasil]
-image: "https://via.placeholder.com/400x300?text=Salvatoria+McIntosh"
 ---
 
 ### Resumo da Contribuição

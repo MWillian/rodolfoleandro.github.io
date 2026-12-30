@@ -1,9 +1,8 @@
----
+﻿---
 title: "Descoberta de Espécies: Lacunas e Perspectivas"
 description: "Mesa redonda sobre o estado do conhecimento e o futuro da taxonomia no Brasil."
 date: "2020-09-01"
 categories: [Mesa Redonda, Taxonomia, Biodiversidade]
-image: "https://via.placeholder.com/400x300?text=Taxonomia+Brasil"
 ---
 
 ### Discussão Acadêmica

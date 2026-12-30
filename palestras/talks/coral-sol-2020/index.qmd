@@ -1,9 +1,8 @@
----
+﻿---
 title: "Anelídeos e o Coral-Sol na Baía da Ilha Grande"
 description: "Estudo sobre a associação entre comunidades de anelídeos e o coral invasor Tubastraea spp."
 date: "2020-03-05"
 categories: [Congresso, Ecologia, Invasões Biológicas]
-image: "https://via.placeholder.com/400x300?text=Coral-Sol+Associação"
 ---
 
 ### Resumo da Pesquisa

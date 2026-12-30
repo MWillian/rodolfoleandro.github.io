@@ -1,7 +1,6 @@
----
+﻿---
 title: "Sistemática de Anelídeos"
 description: "Taxonomia, filogenia e evolução de atributos morfológicos de Polychaeta."
-image: "https://via.placeholder.com/400x300?text=Sistemática"
 categories: [Zoologia, Evolução, Polychaeta]
 ---
 

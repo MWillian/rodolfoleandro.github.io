@@ -1,67 +1,45 @@
 ---
 title: "Contato"
+subtitle: "Colaborações científicas, orientações, bancas e divulgação científica."
 page-layout: full
-editor: source
 ---
 
-::::::::: {.grid .mt-5}
+::::::::: {.grid .mt-4}
 
-::: {.g-col-12 .g-col-md-5}
-### Vamos Conversar?
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body .p-4}
+### <i class="bi bi-envelope-paper-fill text-primary me-2"></i> Vamos Conversar?
 
-Tem interesse em colaborar em projetos de pesquisa, falar sobre biodiversidade marinha ou discutir possíveis orientações? Fique à vontade para me enviar uma mensagem!
+Tem interesse em colaborar em projetos de pesquisa, falar sobre biodiversidade marinha, ciência aberta ou discutir possíveis orientações na graduação ou pós-graduação?
 
-Este formulário é destinado a contatos profissionais, propostas de projetos, participações em bancas e colaborações acadêmicas.
+O canal mais rápido para contatos profissionais, convites para palestras, participações em bancas e parcerias acadêmicas é por e-mail:
 
-<br>
-**Outros canais de comunicação:**
-
-<ul class="list-unstyled mt-3" style="line-height: 2.0;">
-  <li><i class="bi bi-envelope-at-fill text-primary me-2"></i> <a href="mailto:rleandronascimento@gmail.com" class="text-decoration-none">rleandronascimento@gmail.com</a></li>
-  <li><i class="bi bi-mortarboard-fill text-primary me-2"></i> <a href="http://lattes.cnpq.br/4154959001863047" target="_blank" class="text-decoration-none">Currículo Lattes</a></li>
-  <li><i class="bi bi-person-vcard text-primary me-2"></i> <a href="https://orcid.org/0000-0002-2133-0880" target="_blank" class="text-decoration-none">Portal ORCID</a></li>
-  <li><i class="bi bi-linkedin text-primary me-2"></i> <a href="https://www.linkedin.com/in/rodolfo-leandro" target="_blank" class="text-decoration-none">LinkedIn</a></li>
-</ul>
-
+<div class="d-grid mt-4">
+  <a href="mailto:rleandronascimento@gmail.com" class="btn btn-primary btn-lg">
+    <i class="bi bi-envelope-at-fill me-2"></i> rleandronascimento@gmail.com
+  </a>
+</div>
 :::
-
-::: {.g-col-12 .g-col-md-1}
+:::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.card .shadow-sm .border-0}
+::: {.card .h-100 .shadow-sm}
 ::: {.card-body .p-4}
+### <i class="bi bi-globe2 text-primary me-2"></i> Redes & Perfis Acadêmicos
 
-```{=html}
-<form action="https://formspree.io/f/SEU_CODIGO_AQUI" method="POST" accept-charset="utf-8">
-  
-  <div class="mb-3">
-    <label for="full-name" class="form-label fw-bold">Nome</label>
-    <input type="text" name="name" id="full-name" class="form-control" placeholder="Como devemos lhe chamar?" required>
-  </div>
-  
-  <div class="mb-3">
-    <label for="email-address" class="form-label fw-bold">E-mail</label>
-    <input type="email" name="_replyto" id="email-address" class="form-control" placeholder="seu@email.com" required>
-  </div>
-  
-  <div class="mb-4">
-    <label for="message" class="form-label fw-bold">Mensagem</label>
-    <textarea rows="5" name="message" id="message" class="form-control" placeholder="Escreva sua mensagem detalhada aqui..." required></textarea>
-  </div>
-  
-  <div class="d-grid">
-    <button type="submit" class="btn btn-primary btn-lg">
-      <i class="bi bi-send-fill me-2"></i> Enviar Mensagem
-    </button>
-  </div>
+Acompanhe publicações, códigos abertos, observações de campo e atualizações profissionais:
 
-</form>
-```
-
+<ul class="list-unstyled mt-3" style="line-height: 2.2;">
+  <li><i class="bi bi-mortarboard-fill text-primary me-2"></i> <a href="https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047" target="_blank">Currículo Lattes</a></li>
+  <li><i class="bi bi-person-vcard text-primary me-2"></i> <a href="https://orcid.org/0000-0002-2133-0880" target="_blank">ORCID (0000-0002-2133-0880)</a></li>
+  <li><i class="bi bi-github text-primary me-2"></i> <a href="https://github.com/Rodolfolns" target="_blank">GitHub (@Rodolfolns)</a></li>
+  <li><i class="bi bi-binoculars-fill text-primary me-2"></i> <a href="https://www.inaturalist.org/people/6611462" target="_blank">iNaturalist</a></li>
+  <li><i class="bi bi-linkedin text-primary me-2"></i> <a href="https://www.linkedin.com/in/rodolfo-leandro" target="_blank">LinkedIn</a></li>
+</ul>
 :::
 :::
 :::
 
 :::::::::
-

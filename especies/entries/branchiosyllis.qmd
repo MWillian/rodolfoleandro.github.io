@@ -1,9 +1,8 @@
----
+﻿---
 title: "Branchiosyllis spp."
 description: "Descrição de duas novas espécies de anelídeos associados a esponjas no Nordeste do Brasil."
 date: "2019-03-22"
 categories: [Annelida, Syllidae, Taxonomia, Atlântico Sul]
-image: "https://via.placeholder.com/400x300?text=Branchiosyllis+spp." 
 --- 
 
 ### Resumo do Descobrimento
