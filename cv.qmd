@@ -1,62 +1,88 @@
 ---
 title: "Currículo"
-subtitle: "Formação acadêmica, atuação profissional, projetos e produção científica."
+subtitle: "Formação acadêmica, pós-doutorados, atuação institucional e serviço à comunidade científica."
 page-layout: full
 toc: true
 ---
 
 ::: {.callout-note icon=false appearance="simple"}
-Para a lista completa e atualizada de produções, bancas e orientações, acesse o [**Currículo Lattes**](https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047){target="_blank"} ou o perfil [**ORCID**](https://orcid.org/0000-0002-2133-0880){target="_blank"}.
+Para consultar a versão oficial completa na Plataforma Lattes ou no ORCID, acesse o [**Currículo Lattes**](https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047){target="_blank"} ou o [**ORCID**](https://orcid.org/0000-0002-2133-0880){target="_blank"}.
 :::
 
-## <i class="bi bi-briefcase-fill text-primary"></i> Atuação Atual
+## Atuação Atual
 
-- **Jovem Pesquisador Fluminense (JPF / FAPERJ)** — Departamento de Biologia Marinha, Universidade Federal Fluminense (UFF).
-- **Docente Colaborador** — Programa de Pós-Graduação em Biodiversidade e Biologia Evolutiva (PPGBBE), Universidade Federal do Rio de Janeiro (UFRJ).
-- **Embaixador** — Rede Brasileira de Reprodutibilidade.
-- **Coordenador** — Projeto *Diário de Bordo: Narrativas Científicas na Década do Oceano* (apoiado pelo Instituto Serrapilheira).
+- **Jovem Pesquisador Fluminense (FAPERJ) & Instituto Serrapilheira (2024–atual)** — Departamento de Biologia Marinha, Laboratório de Ecologia e Evolução Molecular, Universidade Federal Fluminense (UFF).
+- **Docente Colaborador (2024–atual) & Membro Titular da Comissão de Pós-Graduação (2025–atual)** — Programa de Pós-Graduação em Biodiversidade e Biologia Evolutiva (PPGBBE), Universidade Federal do Rio de Janeiro (UFRJ).
+- **Docente Permanente / Colaborador (2024–atual)** — Programa de Pós-Graduação em Biologia Marinha e Ambientes Costeiros (PPGBMAC), Universidade Federal Fluminense (UFF).
+- **Embaixador (2026–2027)** — Rede Brasileira de Reprodutibilidade.
+- **Coordenador de Projeto de Extensão (2024–atual)** — *Diário de Bordo: Narrativas Científicas na Década do Oceano* (financiado pelo Instituto Serrapilheira).
 
 ---
 
-## <i class="bi bi-mortarboard-fill text-primary"></i> Formação Acadêmica
+## Pós-Doutorados & Experiência Profissional
 
 <ul class="list-unstyled" style="line-height: 1.9;">
-  <li><strong>Doutorado em Biodiversidade e Biologia Evolutiva</strong> (2019) <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ)</span></li>
-  <li><strong>Mestrado em Diversidade Biológica e Conservação</strong> (2015) <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
-  <li><strong>Bacharelado em Ciências Biológicas</strong> (2013) <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
+  <li><strong>Pós-Doutorado — Jovem Pesquisador Fluminense (2024–atual)</strong> <br> <span class="text-muted">Universidade Federal Fluminense (UFF) &bull; Bolsista FAPERJ / Chamada Conjunta FAPERJ–Serrapilheira (Edital nº 1/2023) — Ecologia de comunidades, macroecologia e dimensionalidade da biodiversidade marinha.</span></li>
+  <li><strong>Pós-Doutorado Nota 10 (2022–2024)</strong> <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) &bull; Bolsista FAPERJ (PPGBBE) — Sistemática molecular, evolução morfológica e métodos filogenéticos comparativos.</span></li>
+  <li><strong>Pós-Doutorado — Rede Rio Doce Mar / PMBA (2020–2021)</strong> <br> <span class="text-muted">Universidade Federal do Espírito Santo (UFES) &bull; Bolsista FEST — Coordenação analítica e avaliação de impactos ambientais sobre a macrofauna bentônica da plataforma continental (foz do Rio Doce a Abrolhos).</span></li>
+  <li><strong>Analista de Serviços Tecnológicos — Biólogo (2020–2021)</strong> <br> <span class="text-muted">Instituto SENAI de Inovação Química Verde (ISI-QV), lotado no CENPES/PETROBRAS — Apoio técnico-científico em avaliação de impacto ambiental, metais traço em animais marinhos e análise de encalhes.</span></li>
 </ul>
 
 ---
 
-## <i class="bi bi-diagram-3-fill text-primary"></i> Áreas de Especialidade
+## Formação Acadêmica
+
+<ul class="list-unstyled" style="line-height: 1.9;">
+  <li><strong>Doutorado em Biodiversidade e Biologia Evolutiva (2015–2019)</strong> <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) &bull; Bolsista CAPES</span> <br> <span class="text-muted"><em>Título:</em> Syllidae (Annelida) de ilhas oceânicas brasileiras &bull; <em>Orientador:</em> Paulo Cesar de Paiva &bull; <em>Coorientador:</em> Marcelo Veronesi Fukuda</span></li>
+  <li><strong>Mestrado em Diversidade Biológica e Conservação nos Trópicos (2013–2015; obtenção em 2016)</strong> <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL) &bull; Bolsista CAPES</span> <br> <span class="text-muted"><em>Título:</em> Syllidae (Annelida: Polychaeta) como indicador de qualidade ambiental em uma plataforma continental tropical sob influência de uma piscicultura marinha experimental &bull; <em>Orientadora:</em> Taciana Kramer de Oliveira Pinto</span></li>
+  <li><strong>Bacharelado em Ciências Biológicas (2009–2012)</strong> <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span> <br> <span class="text-muted"><em>Título:</em> Taxocenose de Syllidae (Annelida: Polychaeta) associados ao fital <em>Caulerpa racemosa</em> no ecossistema recifal da Ponta Verde, Maceió, Alagoas &bull; <em>Orientadora:</em> Hilda Helena Sovierzoski</span></li>
+</ul>
+
+---
+
+## Formação Complementar Selecionada
+
+- **Mapping Trait Evolution** (35h) — Transmitting Science, Espanha (2024).
+- **Biology Meets Programming: Bioinformatics for Beginners** (60h) — University of San Diego, EUA (2018).
+- **Extensão Universitária em R Programming** — Johns Hopkins University, EUA (2016).
+- **II Curso de Verão em Zoologia: Forma, Tempo e Espaço** (40h) — Instituto de Biociências, USP (2014).
+
+---
+
+## Serviço à Comunidade Científica
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-4}
-### Taxonomia & Sistemática
-Descrição de novas espécies, revisão taxonômica e evolução morfológica de anelídeos marinhos (**Polychaeta**, com ênfase em **Syllidae**).
+::: {.g-col-12 .g-col-md-6}
+### Comissões & Revisão Editorial
+- **Membro de Comitê de Assessoramento:** Instituto Serrapilheira (2025).
+- **Membro Titular de Comissão de Pós-Graduação:** PPGBBE/UFRJ (2025–atual).
+- **Revisor de Periódicos:** *Estuarine, Coastal and Shelf Science*, *Oecologia Australis*, *Ecology and Evolution*, *Hydrobiologia*, *Marine Biodiversity*, *Ocean and Coastal Research*, *Zootaxa*, *Papéis Avulsos de Zoologia*, *Brazilian Journal of Biology*, *European Journal of Taxonomy*, *Latin American Journal of Aquatic Research* e *Revista de Biología Marina y Oceanografía*.
 :::
 
-::: {.g-col-12 .g-col-md-4}
-### Macroecologia & Impacto
-Ecologia de comunidades bentônicas, diversidade funcional, biogeografia no Atlântico Sudoeste e avaliação de impactos ambientais.
-:::
-
-::: {.g-col-12 .g-col-md-4}
-### Ciência de Dados & R
-Modelagem estatística, métodos filogenéticos comparativos, eDNA, bibliometria e ciência aberta reproduzível em linguagem **R**.
+::: {.g-col-12 .g-col-md-6}
+### Bancas & Organização de Eventos
+- **Bancas Examinadoras:** 11 dissertações de mestrado, 3 teses de doutorado, 2 exames de qualificação de doutorado, 8 trabalhos de conclusão de curso (TCC) e 6 bancas de seleção/avaliação de pós-graduação (UFRJ, UFF, UFPE, UFAL).
+- **Organização de Eventos:** *IV Simpósio Brasileiro de Polychaeta* (UFF, Niterói, 2025) e exposição *Como acontece a pesquisa? Quem a faz? Nossa história com as minhocas marinhas* (Museu Nacional/UFRJ, 2020).
 :::
 
 :::
 
 ---
 
-## <i class="bi bi-link-45deg text-primary"></i> Perfis e Repositórios
+## Divulgação Científica & Idiomas
+
+- **Mídia:** Pesquisa apresentada na matéria [*"Como minhocas marinhas ajudam a entender a diversidade da costa brasileira"*](https://serrapilheira.org/como-minhocas-marinhas-ajudam-a-entender-a-diversidade-da-costa-brasileira){target="_blank"} — Blog *Ciência Fundamental* (Folha de S.Paulo / Instituto Serrapilheira, 2024).
+- **Idiomas:** Português (fluente), Inglês (lê e escreve bem; compreende bem; fala razoavelmente), Espanhol (compreende e lê bem; fala razoavelmente) e Francês (compreende e lê razoavelmente).
+
+---
+
+## Perfis e Repositórios
 
 <div class="d-flex flex-wrap gap-2 mt-3">
-  <a href="https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047" class="btn btn-outline-primary" target="_blank"><i class="bi bi-mortarboard me-1"></i> Currículo Lattes</a>
-  <a href="https://orcid.org/0000-0002-2133-0880" class="btn btn-outline-primary" target="_blank"><i class="bi bi-person-vcard me-1"></i> ORCID</a>
-  <a href="https://github.com/Rodolfolns" class="btn btn-outline-primary" target="_blank"><i class="bi bi-github me-1"></i> GitHub</a>
-  <a href="https://www.inaturalist.org/people/6611462" class="btn btn-outline-primary" target="_blank"><i class="bi bi-binoculars me-1"></i> iNaturalist</a>
-  <a href="https://www.linkedin.com/in/rodolfo-leandro" class="btn btn-outline-primary" target="_blank"><i class="bi bi-linkedin me-1"></i> LinkedIn</a>
+  <a href="https://busca-cv-lattes.cnpq.br/curriculo/4154959001863047" class="btn btn-outline-primary" target="_blank">Currículo Lattes</a>
+  <a href="https://orcid.org/0000-0002-2133-0880" class="btn btn-outline-primary" target="_blank">ORCID</a>
+  <a href="https://github.com/Rodolfolns" class="btn btn-outline-primary" target="_blank">GitHub</a>
+  <a href="https://www.inaturalist.org/people/6611462" class="btn btn-outline-primary" target="_blank">iNaturalist</a>
+  <a href="https://www.linkedin.com/in/rodolfo-leandro" class="btn btn-outline-primary" target="_blank">LinkedIn</a>
 </div>

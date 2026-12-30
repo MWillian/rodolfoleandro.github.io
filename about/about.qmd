@@ -57,9 +57,10 @@ Atualmente, sou **Jovem Pesquisador Fluminense (FAPERJ)** vinculado ao Departame
 ## Trajetória Profissional
 
 <ul class="list-unstyled" style="line-height: 1.9;">
-  <li><strong>Jovem Pesquisador Fluminense (FAPERJ) &amp; Instituto Serrapilheira</strong> &bull; 2024–atual <br> <span class="text-muted">Universidade Federal Fluminense (UFF) — Selecionado na chamada conjunta Serrapilheira/FAPERJ para investigar padrões de biodiversidade e dimensionalidade de comunidades marinhas costeiras com grandes conjuntos de dados.</span></li>
-  <li><strong>Pós-Doutorado Nota 10 (FAPERJ)</strong> &bull; 2022–2024 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Macroecologia, diversidade funcional e sistemática de anelídeos marinhos no Atlântico Sudoeste.</span></li>
-  <li><strong>Pesquisador — Rede Rio Doce Mar / PMBA</strong> &bull; 2020–2021 <br> <span class="text-muted">Monitoramento dos impactos dos rejeitos de minério de ferro do rompimento da barragem de Fundão (Mariana-MG) sobre a macrofauna bentônica da plataforma continental marinha.</span></li>
+  <li><strong>Jovem Pesquisador Fluminense (FAPERJ) &amp; Instituto Serrapilheira</strong> &bull; 2024–atual <br> <span class="text-muted">Universidade Federal Fluminense (UFF) — Selecionado na chamada conjunta FAPERJ–Serrapilheira (Edital nº 1/2023) para investigar padrões de biodiversidade e dimensionalidade de comunidades marinhas costeiras com grandes conjuntos de dados.</span></li>
+  <li><strong>Pós-Doutorado Nota 10 (FAPERJ)</strong> &bull; 2022–2024 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Sistemática molecular, evolução morfológica e métodos filogenéticos comparativos.</span></li>
+  <li><strong>Pós-Doutorado — Rede Rio Doce Mar / PMBA</strong> &bull; 2020–2021 <br> <span class="text-muted">Universidade Federal do Espírito Santo (UFES / FEST) — Coordenação analítica e monitoramento dos impactos dos rejeitos da barragem de Fundão sobre a macrofauna bentônica da plataforma continental marinha.</span></li>
+  <li><strong>Analista de Serviços Tecnológicos (Biólogo)</strong> &bull; 2020–2021 <br> <span class="text-muted">Instituto SENAI de Inovação Química Verde / CENPES-PETROBRAS — Apoio técnico-científico em avaliação de impacto ambiental, metais traço em animais marinhos e análise de encalhes.</span></li>
 </ul>
 
 ---
@@ -129,6 +130,6 @@ Ao longo da minha pesquisa taxonômica, contribuí para a descoberta, descriçã
 ---
 
 ::: {.callout-tip icon=false}
-## <i class="bi bi-mic-fill"></i> Comunicação e Divulgação Científica
-Acredito que a ciência deve romper as bolhas acadêmicas. Sou contemplado pelo edital **Ciência + Jornalismo** do **Instituto Serrapilheira** e coordeno o projeto **Diário de Bordo: Narrativas Científicas na Década do Oceano**, um podcast que leva o cotidiano da pesquisa marinha ao grande público.
+## Comunicação e Divulgação Científica
+Acredito que a ciência deve romper as bolhas acadêmicas. Sou contemplado pelo edital **Ciência + Jornalismo** do **Instituto Serrapilheira** e coordeno o projeto de extensão **Diário de Bordo: Narrativas Científicas na Década do Oceano**, um podcast que leva o cotidiano da pesquisa marinha ao grande público. Minha pesquisa também foi destaque na matéria [*"Como minhocas marinhas ajudam a entender a diversidade da costa brasileira"*](https://serrapilheira.org/como-minhocas-marinhas-ajudam-a-entender-a-diversidade-da-costa-brasileira){target="_blank"} (*Folha de S.Paulo* / Blog *Ciência Fundamental*, 2024).
 :::

@@ -17,9 +17,9 @@ Minha pesquisa integra taxonomia clássica, ecologia de comunidades e métodos q
 ### Macroecologia & Dimensionalidade de Comunidades
 
 <span class="badge bg-primary mb-2">UFF</span>
-<span class="badge bg-secondary mb-2">FAPERJ JPF &amp; Instituto Serrapilheira</span>
+<span class="badge bg-secondary mb-2">FAPERJ JPF &amp; Instituto Serrapilheira (2024–atual)</span>
 
-Investigação dos fatores ambientais, espaciais e evolutivos que governam a distribuição das espécies e a dimensionalidade de comunidades marinhas costeiras ao longo do Atlântico Sudoeste, utilizando grandes conjuntos de dados de biodiversidade.
+Coordenação do projeto *"O que governa a dimensionalidade de comunidades marinhas costeiras ao longo do Atlântico Sudoeste?"*, investigando os fatores ambientais, espaciais e evolutivos que estruturam múltiplas dimensões da biodiversidade com grandes conjuntos de dados.
 
 - **Foco:** Diversidade funcional, ressurgência sazonal, gradientes batimétricos e complexidade de hábitat (macroalgas).
 - **Artigos relacionados:** [Diversidade funcional em macroalgas (2026)](../publications/macroalgae-functional-diversity-2026/index.qmd) &bull; [Ressurgência no Atlântico Sudoeste (2025)](../publications/upwelling-functional-overdispersion-2025/index.qmd)
@@ -33,11 +33,11 @@ Investigação dos fatores ambientais, espaciais e evolutivos que governam a dis
 ### Sistemática, Taxonomia & Evolução de Polychaeta
 
 <span class="badge bg-primary mb-2">UFRJ</span>
-<span class="badge bg-secondary mb-2">Pós-Doutorado Nota 10 / Doutorado</span>
+<span class="badge bg-secondary mb-2">2021–atual</span>
 
-Estudo da sistemática, delimitação de complexos de espécies crípticas e evolução de caracteres morfológicos em anelídeos marinhos (**Polychaeta**), com ênfase na família **Syllidae** em ilhas oceânicas brasileiras e associações simbióticas com esponjas.
+Coordenação do projeto *"Rápido e devagar: sistemática, diversificação e evolução da disparidade morfológica em Annelida"*, além de atuação no projeto *PROTAX* para ampliação da coleção de poliquetas do Museu Nacional (MNRJP, 2020–2024).
 
-- **Foco:** Descrição de novos táxons, hipóteses filogenéticas e chaves de identificação.
+- **Foco:** Delimitação do complexo *Haplosyllis spongicola*, caracteres-chave em *Syllidae*, hipóteses filogenéticas e novas espécies em ilhas oceânicas.
 - **Resultados:** [8 novas espécies descritas](../especies/index.qmd) &bull; [Endossimbiose em *Haplosyllides* (2024)](../publications/haplosyllides-endosymbiosis-2024/index.qmd)
 :::
 :::
@@ -46,14 +46,14 @@ Estudo da sistemática, delimitação de complexos de espécies crípticas e evo
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body .p-4}
-### Ecologia Bentônica & Impactos Ambientais
+### Ecologia Bentônica, eDNA & Impactos Ambientais
 
-<span class="badge bg-primary mb-2">Rede Rio Doce Mar / PMBA</span>
+<span class="badge bg-primary mb-2">UFRJ / UFF / UFES</span>
 <span class="badge bg-secondary mb-2">2020–atual</span>
 
-Avaliação de impactos antrópicos e dinâmicas ambientais sobre a macrofauna bentônica em plataformas continentais, cultivos costeiros e lagoas costeiras tropicais.
+Atuação no projeto *"Esponjas como fonte de DNA ambiental: testando o efeito de diferentes classes e sistemas aquíferos"* (2026–atual, FAPERJ/CNPq) e experiência prévia na **Rede Rio Doce Mar / PMBA** (2020–2021) avaliando os efeitos de rejeitos da barragem de Fundão sobre o bentos marinho.
 
-- **Foco:** Impactos dos rejeitos de minério de ferro (rompimento da barragem de Fundão) e efeitos de hidroperíodo e eutrofização em lagoas costeiras.
+- **Foco:** eDNA metabarcoding em Arraial do Cabo, avaliação de impacto ambiental, lagoas costeiras tropicais e contaminantes.
 - **Artigos relacionados:** [Impacto da barragem de Fundão (2022)](../publications/fundao-dam-2022/index.qmd) &bull; [Lagoas costeiras tropicais (2026)](../publications/coastal-lagoons-2026/index.qmd)
 :::
 :::
@@ -62,15 +62,15 @@ Avaliação de impactos antrópicos e dinâmicas ambientais sobre a macrofauna b
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100 .shadow-sm}
 ::: {.card-body .p-4}
-### Ciência de Dados, Bibliometria & Reprodutibilidade
+### Ciência de Dados, Extensão & Reprodutibilidade
 
 <span class="badge bg-primary mb-2">R &amp; Python</span>
-<span class="badge bg-secondary mb-2">Rede Brasileira de Reprodutibilidade</span>
+<span class="badge bg-secondary mb-2">Serrapilheira &amp; RBR (2024–atual)</span>
 
-Aplicação de métodos quantitativos, síntese bibliométrica e fluxos de trabalho abertos para mapear lacunas do conhecimento da biodiversidade marinha e promover boas práticas de ciência reproduzível.
+Coordenação do projeto de extensão *"Diário de Bordo: Narrativas Científicas na Década do Oceano"* (Instituto Serrapilheira, 2024–atual), aliado a sínteses bibliométricas e práticas de ciência aberta como embaixador da **Rede Brasileira de Reprodutibilidade (2026–2027)**.
 
-- **Foco:** Delineamento amostral, métodos filogenéticos comparativos, DNA ambiental (eDNA) e cienciometria.
-- **Artigos e posts:** [Análise bibliométrica de Polychaeta no Brasil (2024)](../publications/bibliometric-analysis-2024/index.qmd) &bull; [Reprodutibilidade em R](../blog/posts/ciencia-reprodutivel-em-r/index.qmd)
+- **Foco:** Delineamento amostral, métodos filogenéticos comparativos, divulgação científica e 3 manuscritos submetidos em 2026 (*Limnology and Oceanography*, *Hydrobiologia*, *Ecology*).
+- **Artigos e posts:** [Análise bibliométrica de Polychaeta no Brasil (2024)](../publications/bibliometric-analysis-2024/index.qmd) &bull; [Diário de Bordo](../blog/posts/diario-de-bordo-divulgacao/index.qmd)
 :::
 :::
 :::
