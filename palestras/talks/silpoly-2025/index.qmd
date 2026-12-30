@@ -1,0 +1,27 @@
+---
+title: "VII Simposio Latinoamericano de Polychaeta (Silpoly)"
+description: "Apresentação oral sobre partição hierárquica da diversidade beta, contingência espacial e ressurgência em comunidades de poliquetas."
+date: "2025-09-01"
+categories: [Simpósio, Macroecologia, Polychaeta]
+image: "../../../img/talk-placeholder.svg"
+---
+
+![Espaço reservado para imagem do simpósio.](../../../img/talk-placeholder.svg){fig-alt="Imagem da palestra em breve" .img-fluid .rounded .mb-4}
+
+### Resumo
+
+Apresentação oral do trabalho *"Hierarchical beta diversity partitioning reveals the roles of distance decay of similarity, spatial contingency, and upwelling in polychaete communities"* no **VII Simposio Latinoamericano de Polychaeta – Silpoly (2025)**.
+
+### Principais Pontos
+
+- Partição hierárquica da diversidade beta em assembleias de poliquetas.
+- Papel do decaimento da similaridade com a distância e da contingência espacial.
+- Influência da ressurgência na estruturação de comunidades bentônicas.
+
+### Ficha do Evento
+
+<ul class="list-unstyled mt-3" style="line-height: 1.8;">
+  <li><strong>Formato:</strong> <span class="text-muted">Apresentação oral</span></li>
+  <li><strong>Evento:</strong> <span class="text-muted">VII Simposio Latinoamericano de Polychaeta – Silpoly</span></li>
+  <li><strong>Ano:</strong> <span class="text-muted">2025</span></li>
+</ul>
