@@ -1,7 +1,7 @@
 ---
 title: "Rodolfo Leandro Nascimento Silva"
 subtitle: "Jovem Pesquisador Fluminense (UFF) | Taxonomista & Ecólogo Marinho"
-image: profile.jpg 
+image: profile.jpg
 about:
   template: trestles
   image-width: 16em
@@ -28,8 +28,8 @@ about:
       text: "LinkedIn"
       aria-label: "LinkedIn"
       href: https://www.linkedin.com/in/rodolfo-leandro
-format: 
-  html: 
+format:
+  html:
     page-layout: full
     toc: false
 ---
@@ -38,17 +38,15 @@ format:
 
 ## Olá! Sou o Rodolfo.
 
-Sou ecólogo e zoólogo, apaixonado por entender a diversidade marinha através das "minhocas marinhas" (Polychaeta) e de modelos teóricos complexos.
+Sou ecólogo e zoólogo marinho, dedicado a compreender como a biodiversidade oceânica se organiza, evolui e responde às mudanças ambientais. Meu foco principal são os anelídeos marinhos (**Polychaeta**), integrando taxonomia clássica, ecologia de comunidades, macroecologia e ciência de dados (**R** e **Python**).
 
-Atualmente, sou **Jovem Pesquisador Fluminense (JPF)** vinculado ao Departamento de Biologia Marinha da **Universidade Federal Fluminense (UFF)** e atuo como docente colaborador na **UFRJ**.
+Atualmente, sou **Jovem Pesquisador Fluminense (FAPERJ)** vinculado ao Departamento de Biologia Marinha da **Universidade Federal Fluminense (UFF)** e docente colaborador na **Universidade Federal do Rio de Janeiro (UFRJ)**, atuando também na formação de estudantes de graduação, mestrado e doutorado.
 
-### Trajetória Acadêmica
+### Formação Acadêmica
 
 <ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Doutorado em Biodiversidade e Biologia Evolutiva</strong> &bull; 2019 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ)</span></li>
-  
-  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Mestrado em Diversidade Biológica e Conservação</strong> &bull; 2015 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
-  
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Doutorado em Biodiversidade e Biologia Evolutiva</strong> &bull; 2015–2019 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Taxonomia e sistemática de <em>Syllidae</em> em ilhas oceânicas brasileiras</span></li>
+  <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Mestrado em Diversidade Biológica e Conservação nos Trópicos</strong> &bull; 2015 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
   <li><i class="bi bi-mortarboard-fill text-primary"></i> <strong>Bacharelado em Ciências Biológicas</strong> &bull; 2013 <br> <span class="text-muted">Universidade Federal de Alagoas (UFAL)</span></li>
 </ul>
 
@@ -56,25 +54,81 @@ Atualmente, sou **Jovem Pesquisador Fluminense (JPF)** vinculado ao Departamento
 
 ---
 
-## Sobre mim
+## Pós-Doutorado & Trajetória Profissional
 
-Minha pesquisa é movida por perguntas sobre como a biodiversidade se organiza e evolui no tempo e no espaço. Tenho focado minha carreira no estudo dos **Polychaeta**, explorando desde a sistemática e evolução de seus atributos morfológicos até a macroecologia e biogeografia marinha.
+<ul class="list-unstyled" style="line-height: 1.9;">
+  <li><i class="bi bi-award-fill text-primary"></i> <strong>Jovem Pesquisador Fluminense (FAPERJ) &amp; Instituto Serrapilheira</strong> &bull; 2024–atual <br> <span class="text-muted">Universidade Federal Fluminense (UFF) — Selecionado na chamada conjunta Serrapilheira/FAPERJ para investigar padrões de biodiversidade e dimensionalidade de comunidades marinhas costeiras com grandes conjuntos de dados.</span></li>
+  <li><i class="bi bi-award-fill text-primary"></i> <strong>Pós-Doutorado Nota 10 (FAPERJ)</strong> &bull; 2022–2024 <br> <span class="text-muted">Universidade Federal do Rio de Janeiro (UFRJ) — Macroecologia, diversidade funcional e sistemática de anelídeos marinhos no Atlântico Sudoeste.</span></li>
+  <li><i class="bi bi-water text-primary"></i> <strong>Pesquisador — Rede Rio Doce Mar / PMBA</strong> &bull; 2020–2021 <br> <span class="text-muted">Monitoramento dos impactos dos rejeitos de minério de ferro do rompimento da barragem de Fundão (Mariana-MG) sobre a macrofauna bentônica da plataforma continental marinha.</span></li>
+</ul>
+
+---
+
+## Áreas de Atuação
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-6}
-### Pesquisa e Impacto
-Trabalhei ativamente no monitoramento dos impactos do rompimento da barragem de Fundão (Mariana-MG) na biodiversidade marinha, coordenando análises estatísticas e taxonômicas para entender os efeitos de rejeitos de minério no bentos. Essa experiência consolidou meu interesse em **Ecologia Aplicada** e **Avaliação de Impacto Ambiental**.
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+### <i class="bi bi-bug-fill text-primary"></i> Taxonomia & Evolução
+Descrição de novas espécies, revisão de gêneros e estudo da evolução morfológica e diversidade oculta de **Polychaeta** (especialmente *Syllidae*) na costa e em ilhas oceânicas do Brasil.
+:::
+:::
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### Dados e Reprodutibilidade
-Sou um entusiasta da **Linguagem R** e utilizo métodos estatísticos avançados para análise de dados ecológicos. Como embaixador da **Rede Brasileira de Reprodutibilidade**, busco promover práticas de ciência aberta e transparente em todas as etapas da pesquisa científica.
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+### <i class="bi bi-graph-up text-primary"></i> Ecologia & Impacto
+Ecologia teórica de comunidades, diversidade funcional, biogeografia marinha e avaliação de impactos ambientais em ecossistemas costeiros e lagoas tropicais.
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100 .shadow-sm}
+::: {.card-body}
+### <i class="bi bi-code-slash text-primary"></i> Dados & Ciência Aberta
+Análise quantitativa de biodiversidade em **R** e **Python**, métodos filogenéticos comparativos e atuação como embaixador da **Rede Brasileira de Reprodutibilidade (2026–2027)**.
+:::
+:::
 :::
 
 :::
+
+---
+
+## Principais Espécies & Contribuições Taxonômicas
+
+Ao longo da minha pesquisa taxonômica, contribuí para a descoberta, descrição e revisão de diversos táxons de anelídeos marinhos no Atlântico Sudoeste:
+
+<ul class="list-unstyled" style="line-height: 1.9;">
+  <li><i class="bi bi-stars text-primary"></i> <strong><em>Branchiosyllis</em> spp. (2019):</strong> Descrição de duas novas espécies associadas a esponjas marinhas no litoral do Nordeste brasileiro (<a href="../especies/entries/branchiosyllis.qmd">ver detalhes</a>).</li>
+  <li><i class="bi bi-stars text-primary"></i> <strong><em>Exogone</em> sp. nov. (2020):</strong> Descrição de nova espécie e evidências de diversidade críptica em ilhas oceânicas brasileiras (<a href="../especies/entries/exogone.qmd">ver detalhes</a>).</li>
+  <li><i class="bi bi-stars text-primary"></i> <strong><em>Salvatoria</em> McIntosh, 1885 (2021):</strong> Sinopse taxonômica abrangente do gênero em águas costeiras e oceânicas do Brasil (<a href="../especies/entries/salvatoria.qmd">ver detalhes</a>).</li>
+  <li><i class="bi bi-stars text-primary"></i> <strong>Sílides <em>incertae sedis</em> (2024):</strong> Descrição de duas novas espécies de ilhas oceânicas brasileiras em <em>European Journal of Taxonomy</em> (<a href="../especies/entries/incertae-sedis.qmd">ver detalhes</a>).</li>
+</ul>
+
+[Explorar todas as espécies &rarr;](../especies/index.qmd)
+
+---
+
+## Produções Científicas de Destaque
+
+<ul class="list-unstyled" style="line-height: 1.9;">
+  <li><i class="bi bi-journal-text text-primary"></i> <strong>Estuaries and Coasts (2026):</strong> <em>Local Environmental Habitat Templates and Hydroperiod Contingency Jointly Shape Benthic Macroinvertebrate Dynamics in Tropical Choked Coastal Lagoons</em> — <a href="https://doi.org/10.1007/s12237-026-01827-x" target="_blank">DOI</a></li>
+  <li><i class="bi bi-journal-text text-primary"></i> <strong>Hydrobiologia (2026):</strong> <em>Macroalgae morphological complexity affects the functional diversity of epifaunal annelid assemblages</em> — <a href="https://doi.org/10.1007/s10750-026-06176-1" target="_blank">DOI</a></li>
+  <li><i class="bi bi-journal-text text-primary"></i> <strong>Marine Ecology Progress Series (2025):</strong> <em>Seasonal upwelling and depth-driven gradients foster functional overdispersion in Southwestern Atlantic annelid assemblages</em> — <a href="https://doi.org/10.3354/meps14896" target="_blank">DOI</a></li>
+  <li><i class="bi bi-journal-text text-primary"></i> <strong>Ocean and Coastal Research (2024):</strong> <em>Polychaete research in Brazil: a bibliometric analysis</em> — <a href="https://doi.org/10.1590/2675-2824072.23105" target="_blank">DOI</a></li>
+  <li><i class="bi bi-journal-text text-primary"></i> <strong>Science of The Total Environment (2022):</strong> <em>The Fundão dam failure: Iron ore tailing impact on marine benthic macrofauna</em> — <a href="https://doi.org/10.1016/j.scitotenv.2022.156205" target="_blank">DOI</a></li>
+</ul>
+
+[Ver lista completa de publicações &rarr;](../publications/index.qmd)
+
+---
 
 ::: {.callout-tip icon=false}
-## <i class="bi bi-mic-fill"></i> Comunicação e Divulgação
-Acredito que a ciência deve romper as bolhas acadêmicas. Sou coordenador do projeto **Diário de Bordo: Narrativas Científicas na Década do Oceano**, um podcast que leva o cotidiano da pesquisa marinha ao grande público, apoiado pelo **Instituto Serrapilheira**.
+## <i class="bi bi-mic-fill"></i> Comunicação e Divulgação Científica
+Acredito que a ciência deve romper as bolhas acadêmicas. Sou contemplado pelo edital **Ciência + Jornalismo** do **Instituto Serrapilheira** e coordeno o projeto **Diário de Bordo: Narrativas Científicas na Década do Oceano**, um podcast que leva o cotidiano da pesquisa marinha ao grande público.
 :::
