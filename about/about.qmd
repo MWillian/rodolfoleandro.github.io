@@ -36,7 +36,7 @@ format:
 
 :::: {#hero-heading}
 
-## Olá! Sou o Rodolfo.
+## Olá! Me chamo Rodolfo Leandro.
 
 Sou ecólogo e zoólogo marinho, dedicado a compreender como a biodiversidade oceânica se organiza, evolui e responde às mudanças ambientais. Meu foco principal são os anelídeos marinhos (**Polychaeta**), integrando taxonomia clássica, ecologia de comunidades, macroecologia e ciência de dados (**R** e **Python**).
 
