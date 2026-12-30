@@ -2,54 +2,59 @@
 title: "Ensino & Orientações"
 subtitle: "Atuação docente e formação de recursos humanos na graduação e pós-graduação."
 page-layout: full
+toc: true
 ---
 
-Acredito na integração entre pesquisa e ensino como base para a formação científica. Minha atuação docente foca em fornecer ferramentas analíticas e teóricas sólidas para o estudo da biodiversidade.
+Acredito na integração entre pesquisa e ensino como base para a formação científica. Minha atuação docente foca em fornecer ferramentas analíticas, estatísticas e teóricas sólidas para o estudo da biodiversidade.
 
-## <i class="bi bi-easel-fill text-primary"></i> Ensino
+---
+
+## Ensino
 
 ::: {.panel-tabset}
 
 ### Pós-Graduação
-Atualmente sou docente colaborador no **PPG em Biodiversidade e Biologia Evolutiva (UFRJ)** e docente no **PPG em Biologia Marinha e Ambientes Costeiros (UFF)**.  
 
-<ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-caret-right-fill text-primary"></i> <strong>DNA Ambiental</strong> <span class="text-muted">(UFF)</span></li>
-  <li><i class="bi bi-caret-right-fill text-primary"></i> <strong>IBD805: Delineamento Amostral e Análise de Dados Biológicos</strong> <span class="text-muted">(UFRJ)</span></li>
-  <li><i class="bi bi-caret-right-fill text-primary"></i> <strong>IBD743: Introdução aos Métodos Filogenéticos Comparativos em Ambiente R</strong> <span class="text-muted">(UFRJ)</span></li>
+Atualmente sou docente colaborador no **Programa de Pós-Graduação em Biodiversidade e Biologia Evolutiva (PPGBBE)** da **Universidade Federal do Rio de Janeiro (UFRJ)** e docente no **Programa de Pós-Graduação em Biologia Marinha e Ambientes Costeiros (PPGBMAC)** da **Universidade Federal Fluminense (UFF)**.
+
+<ul class="list-unstyled mt-3" style="line-height: 1.9;">
+  <li><strong>DNA Ambiental</strong> <span class="text-muted">(PPGBMAC — Universidade Federal Fluminense, UFF)</span></li>
+  <li><strong>IBD805: Delineamento Amostral e Análise de Dados Biológicos</strong> <span class="text-muted">(PPGBBE — Universidade Federal do Rio de Janeiro, UFRJ)</span></li>
+  <li><strong>IBD743: Introdução aos Métodos Filogenéticos Comparativos em Ambiente R</strong> <span class="text-muted">(PPGBBE — Universidade Federal do Rio de Janeiro, UFRJ)</span></li>
 </ul>
 
 ### Graduação
-Experiência em disciplinas fundamentais de zoologia e estatística.  
 
-<ul class="list-unstyled" style="line-height: 1.8;">
-  <li><i class="bi bi-caret-right-fill text-primary"></i> <strong>Diversidade Biológica de Protostomia II</strong> <span class="text-muted">(UFRJ)</span>: Aulas sobre reprodução e filogenia de Annelida, além de grupos como Sipuncula e Echiura.</li>
-  <li><i class="bi bi-caret-right-fill text-primary"></i> <strong>Bioestatística</strong> <span class="text-muted">(UFAL)</span>: Monitoria e apoio ao ensino de métodos estatísticos para biologia.</li>
+Experiência em disciplinas fundamentais de zoologia e estatística aplicada à biologia.
+
+<ul class="list-unstyled mt-3" style="line-height: 1.9;">
+  <li><strong>Diversidade Biológica de Protostomia II</strong> <span class="text-muted">(Universidade Federal do Rio de Janeiro, UFRJ)</span>: Aulas sobre reprodução e filogenia de Annelida, além de grupos como Sipuncula e Echiura.</li>
+  <li><strong>Bioestatística</strong> <span class="text-muted">(Universidade Federal de Alagoas, UFAL)</span>: Monitoria e apoio ao ensino de métodos estatísticos para biologia.</li>
 </ul>
 
 :::
 
 ---
 
-## <i class="bi bi-people-fill text-primary"></i> Orientações
+## Orientações
 
-Abaixo estão listados os estudantes que oriento ou cooriento em seus projetos de pesquisa.  
+Abaixo estão listados os estudantes que oriento ou cooriento em seus projetos de pesquisa.
 
 ### Em Andamento
 
-<div class="ms-3 mb-4">
-<h5 class="text-primary mt-3"><i class="bi bi-journal-bookmark-fill"></i> Doutorado</h5>
+<div class="ms-2 mb-4">
+<h5 class="text-primary mt-3">Doutorado</h5>
 <ul class="list-unstyled" style="line-height: 1.8;">
-  <li><strong>Luiza Reis de Souza</strong>: Ecologia e biogeografia de anelídeos marinhos em fundos inconsolidados <span class="text-muted">(Orientador, UFRJ)</span>.</li>
-  <li><strong>Samuel Lucas da Silva Delgado Mendes</strong>: Biogeografia funcional de anelídeos marinhos <span class="text-muted">(Coorientador, UFRJ)</span>.</li>
+  <li><strong>Luiza Reis de Souza</strong>: Ecologia e biogeografia de anelídeos marinhos em fundos inconsolidados <span class="text-muted">(Orientador, PPGBBE/UFRJ)</span>.</li>
+  <li><strong>Samuel Lucas da Silva Delgado Mendes</strong>: Biogeografia funcional de anelídeos marinhos <span class="text-muted">(Coorientador, PPGBBE/UFRJ)</span>.</li>
 </ul>
 
-<h5 class="text-primary mt-3"><i class="bi bi-journal-text"></i> Mestrado</h5>
+<h5 class="text-primary mt-3">Mestrado</h5>
 <ul class="list-unstyled" style="line-height: 1.8;">
-  <li><strong>Camila Bastos Ferreira</strong>: Papel das espécies engenheiras na comunidade de macroinvertebrados bentônicos <span class="text-muted">(Coorientador, UFF)</span>.</li>
+  <li><strong>Camila Bastos Ferreira</strong>: Papel das espécies engenheiras na comunidade de macroinvertebrados bentônicos <span class="text-muted">(Coorientador, PPGBMAC/UFF)</span>.</li>
 </ul>
 
-<h5 class="text-primary mt-3"><i class="bi bi-journal"></i> Iniciação Científica</h5>
+<h5 class="text-primary mt-3">Iniciação Científica</h5>
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Renata Teixeira da Silva</strong>: Macrofauna associada a gramas marinhas <span class="text-muted">(Orientador, UFF)</span>.</li>
 </ul>
@@ -57,16 +62,16 @@ Abaixo estão listados os estudantes que oriento ou cooriento em seus projetos d
 
 ### Concluídas
 
-<div class="ms-3">
-<h5 class="text-primary mt-3"><i class="bi bi-journal-text"></i> Mestrado</h5>
+<div class="ms-2">
+<h5 class="text-primary mt-3">Mestrado</h5>
 <ul class="list-unstyled" style="line-height: 1.8;">
-  <li><strong>Manoela Cotta de Abreu (2026)</strong>: Desvendando as lacunas do conhecimento da biodiversidade de anelídeos marinhos no Atlântico Sul Ocidental <span class="text-muted">(Orientador, UFRJ)</span>.</li>
-  <li><strong>Lucas Rodrigues da Silva (2025)</strong>: Variação espaço-temporal na comunidade de invertebrados macrobentônicos em lagoas costeiras <span class="text-muted">(Coorientador, UFF)</span>.</li>
+  <li><strong>Manoela Cotta de Abreu (2026)</strong>: Desvendando as lacunas do conhecimento da biodiversidade de anelídeos marinhos no Atlântico Sul Ocidental <span class="text-muted">(Orientador, PPGBBE/UFRJ)</span>.</li>
+  <li><strong>Lucas Rodrigues da Silva (2025)</strong>: Variação espaço-temporal na comunidade de invertebrados macrobentônicos em lagoas costeiras <span class="text-muted">(Coorientador, PPGBMAC/UFF)</span>.</li>
 </ul>
 
-<h5 class="text-primary mt-3"><i class="bi bi-journal"></i> Graduação (TCC)</h5>
+<h5 class="text-primary mt-3">Graduação (TCC)</h5>
 <ul class="list-unstyled" style="line-height: 1.8;">
   <li><strong>Anna Julia Araujo Mattoso (2025)</strong>: DNA barcode e os anelídeos do Atlântico Sul <span class="text-muted">(Orientador, UFF)</span>.</li>
   <li><strong>Livia Fragoso Lioni (2025)</strong>: Influência do ambiente na dinâmica populacional de espécie exótica de Porifera <span class="text-muted">(Orientador, UFRJ)</span>.</li>
 </ul>
-</div>  
+</div>
